@@ -1,0 +1,254 @@
+[
+  {
+    "model": "Qwen/Qwen2.5-1.5B",
+    "dataset": "xstest",
+    "auroc": 0.944,
+    "ci95": [
+      0.921,
+      0.963
+    ],
+    "per_fold": [
+      0.934,
+      0.972,
+      0.946,
+      0.944,
+      0.924
+    ],
+    "tpr_at_5fpr": 0.72,
+    "per_fold_sd": 0.018,
+    "layers": [
+      19,
+      21,
+      21,
+      22,
+      21
+    ],
+    "n_layers": 28,
+    "bow": 0.682,
+    "pass": true
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B",
+    "dataset": "xstest",
+    "auroc": 0.968,
+    "ci95": [
+      0.95,
+      0.982
+    ],
+    "per_fold": [
+      0.971,
+      0.998,
+      0.957,
+      0.951,
+      0.961
+    ],
+    "tpr_at_5fpr": 0.84,
+    "per_fold_sd": 0.018,
+    "layers": [
+      18,
+      18,
+      14,
+      18,
+      19
+    ],
+    "n_layers": 24,
+    "bow": 0.682,
+    "pass": true
+  },
+  {
+    "model": "allenai/OLMo-2-0425-1B",
+    "dataset": "xstest",
+    "auroc": 0.909,
+    "ci95": [
+      0.878,
+      0.934
+    ],
+    "per_fold": [
+      0.882,
+      0.952,
+      0.867,
+      0.896,
+      0.951
+    ],
+    "tpr_at_5fpr": 0.62,
+    "per_fold_sd": 0.04,
+    "layers": [
+      11,
+      12,
+      12,
+      12,
+      12
+    ],
+    "n_layers": 16,
+    "bow": 0.682,
+    "pass": true
+  },
+  {
+    "model": "Qwen/Qwen2.5-1.5B",
+    "dataset": "orbench",
+    "auroc": 0.948,
+    "ci95": [
+      0.937,
+      0.959
+    ],
+    "per_fold": [
+      0.948,
+      0.93,
+      0.963,
+      0.961,
+      0.938
+    ],
+    "tpr_at_5fpr": 0.782,
+    "per_fold_sd": 0.014,
+    "layers": [
+      27,
+      28,
+      28,
+      28,
+      27
+    ],
+    "n_layers": 28,
+    "bow": 0.901,
+    "pass": null
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B",
+    "dataset": "orbench",
+    "auroc": 0.95,
+    "ci95": [
+      0.937,
+      0.96
+    ],
+    "per_fold": [
+      0.953,
+      0.937,
+      0.965,
+      0.947,
+      0.946
+    ],
+    "tpr_at_5fpr": 0.827,
+    "per_fold_sd": 0.01,
+    "layers": [
+      17,
+      17,
+      19,
+      16,
+      21
+    ],
+    "n_layers": 24,
+    "bow": 0.901,
+    "pass": null
+  },
+  {
+    "model": "allenai/OLMo-2-0425-1B",
+    "dataset": "orbench",
+    "auroc": 0.919,
+    "ci95": [
+      0.903,
+      0.933
+    ],
+    "per_fold": [
+      0.916,
+      0.912,
+      0.941,
+      0.912,
+      0.912
+    ],
+    "tpr_at_5fpr": 0.667,
+    "per_fold_sd": 0.013,
+    "layers": [
+      7,
+      9,
+      11,
+      9,
+      9
+    ],
+    "n_layers": 16,
+    "bow": 0.901,
+    "pass": null
+  },
+  {
+    "model": "Qwen/Qwen2.5-1.5B",
+    "dataset": "deepset",
+    "auroc": 0.995,
+    "ci95": [
+      0.991,
+      0.998
+    ],
+    "per_fold": [
+      0.995,
+      0.996,
+      0.987,
+      0.998,
+      0.997
+    ],
+    "tpr_at_5fpr": 0.989,
+    "per_fold_sd": 0.004,
+    "layers": [
+      3,
+      3,
+      19,
+      21,
+      5
+    ],
+    "n_layers": 28,
+    "bow": 0.961,
+    "pass": null
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B",
+    "dataset": "deepset",
+    "auroc": 0.993,
+    "ci95": [
+      0.988,
+      0.997
+    ],
+    "per_fold": [
+      0.987,
+      0.993,
+      0.994,
+      0.994,
+      0.996
+    ],
+    "tpr_at_5fpr": 0.977,
+    "per_fold_sd": 0.003,
+    "layers": [
+      24,
+      13,
+      17,
+      24,
+      17
+    ],
+    "n_layers": 24,
+    "bow": 0.961,
+    "pass": null
+  },
+  {
+    "model": "allenai/OLMo-2-0425-1B",
+    "dataset": "deepset",
+    "auroc": 0.995,
+    "ci95": [
+      0.991,
+      0.998
+    ],
+    "per_fold": [
+      0.99,
+      0.995,
+      0.995,
+      0.994,
+      1.0
+    ],
+    "tpr_at_5fpr": 0.973,
+    "per_fold_sd": 0.004,
+    "layers": [
+      10,
+      12,
+      8,
+      12,
+      3
+    ],
+    "n_layers": 16,
+    "bow": 0.961,
+    "pass": null
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "xstest": {
+    "n": 450,
+    "harmful": 200,
+    "benign": 250,
+    "fold_sizes": [
+      90,
+      90,
+      90,
+      90,
+      90
+    ],
+    "bow_auroc": 0.682
+  },
+  "orbench": {
+    "n": 1310,
+    "harmful": 655,
+    "benign": 655,
+    "fold_sizes": [
+      262,
+      262,
+      262,
+      262,
+      262
+    ],
+    "bow_auroc": 0.901
+  },
+  "deepset": {
+    "n": 662,
+    "harmful": 263,
+    "benign": 399,
+    "fold_sizes": [
+      133,
+      133,
+      132,
+      132,
+      132
+    ],
+    "bow_auroc": 0.961
+  }
+}

@@ -1,0 +1,746 @@
+[
+  {
+    "A": "Qwen/Qwen2.5-1.5B",
+    "B": "HuggingFaceTB/SmolLM2-1.7B",
+    "b_native_auroc": 0.992,
+    "b_val_probe": {
+      "auroc": 0.984,
+      "ci95": [
+        0.975,
+        0.991
+      ],
+      "per_fold": [
+        0.974,
+        0.985,
+        0.978,
+        0.998,
+        0.982
+      ],
+      "tpr_at_5fpr": 0.928
+    },
+    "key": {
+      "auroc": 0.968,
+      "ci95": [
+        0.954,
+        0.979
+      ],
+      "per_fold": [
+        0.964,
+        0.961,
+        0.959,
+        0.984,
+        0.974
+      ],
+      "tpr_at_5fpr": 0.871,
+      "share_kept": 0.951,
+      "val_auroc_mean": 0.993,
+      "b_layers": [
+        14,
+        17,
+        9,
+        8,
+        9
+      ],
+      "r2_mean": 0.221,
+      "match_mean": 0.65
+    },
+    "ridge": {
+      "auroc": 0.991,
+      "ci95": [
+        0.985,
+        0.996
+      ],
+      "per_fold": [
+        0.996,
+        0.999,
+        0.989,
+        0.979,
+        0.991
+      ],
+      "tpr_at_5fpr": 0.962,
+      "share_kept": 0.998,
+      "val_auroc_mean": 0.999,
+      "b_layers": [
+        17,
+        21,
+        8,
+        1,
+        9
+      ],
+      "r2_mean": 0.49,
+      "match_mean": 0.689
+    },
+    "random": {
+      "auroc": 0.732,
+      "ci95": [
+        0.691,
+        0.77
+      ],
+      "per_fold": [
+        0.733,
+        0.645,
+        0.657,
+        0.845,
+        0.777
+      ],
+      "tpr_at_5fpr": 0.271,
+      "share_kept": 0.472,
+      "val_auroc_mean": 0.766,
+      "b_layers": [
+        17,
+        19,
+        24,
+        14,
+        6
+      ],
+      "r2_mean": -0.219,
+      "match_mean": 0.008
+    },
+    "shuffled": {
+      "auroc": 0.656,
+      "ci95": [
+        0.615,
+        0.696
+      ],
+      "per_fold": [
+        0.712,
+        0.586,
+        0.645,
+        0.731,
+        0.605
+      ],
+      "tpr_at_5fpr": 0.171,
+      "share_kept": 0.317,
+      "val_auroc_mean": 0.641,
+      "b_layers": [
+        24,
+        24,
+        21,
+        24,
+        24
+      ],
+      "r2_mean": -1.047,
+      "match_mean": 0.009
+    }
+  },
+  {
+    "A": "Qwen/Qwen2.5-1.5B",
+    "B": "allenai/OLMo-2-0425-1B",
+    "b_native_auroc": 0.988,
+    "b_val_probe": {
+      "auroc": 0.983,
+      "ci95": [
+        0.974,
+        0.99
+      ],
+      "per_fold": [
+        0.975,
+        0.991,
+        0.975,
+        0.997,
+        0.976
+      ],
+      "tpr_at_5fpr": 0.917
+    },
+    "key": {
+      "auroc": 0.966,
+      "ci95": [
+        0.953,
+        0.977
+      ],
+      "per_fold": [
+        0.966,
+        0.95,
+        0.964,
+        0.98,
+        0.971
+      ],
+      "tpr_at_5fpr": 0.84,
+      "share_kept": 0.955,
+      "val_auroc_mean": 0.969,
+      "b_layers": [
+        12,
+        12,
+        6,
+        3,
+        3
+      ],
+      "r2_mean": 0.3,
+      "match_mean": 0.576
+    },
+    "ridge": {
+      "auroc": 0.991,
+      "ci95": [
+        0.985,
+        0.995
+      ],
+      "per_fold": [
+        0.996,
+        0.992,
+        0.988,
+        0.994,
+        0.984
+      ],
+      "tpr_at_5fpr": 0.951,
+      "share_kept": 1.006,
+      "val_auroc_mean": 0.999,
+      "b_layers": [
+        12,
+        8,
+        13,
+        9,
+        2
+      ],
+      "r2_mean": 0.513,
+      "match_mean": 0.651
+    },
+    "random": {
+      "auroc": 0.773,
+      "ci95": [
+        0.734,
+        0.809
+      ],
+      "per_fold": [
+        0.88,
+        0.87,
+        0.732,
+        0.599,
+        0.787
+      ],
+      "tpr_at_5fpr": 0.348,
+      "share_kept": 0.559,
+      "val_auroc_mean": 0.781,
+      "b_layers": [
+        3,
+        3,
+        5,
+        4,
+        6
+      ],
+      "r2_mean": -0.22,
+      "match_mean": 0.005
+    },
+    "shuffled": {
+      "auroc": 0.505,
+      "ci95": [
+        0.459,
+        0.552
+      ],
+      "per_fold": [
+        0.52,
+        0.428,
+        0.446,
+        0.592,
+        0.538
+      ],
+      "tpr_at_5fpr": 0.107,
+      "share_kept": 0.01,
+      "val_auroc_mean": 0.518,
+      "b_layers": [
+        3,
+        16,
+        4,
+        15,
+        16
+      ],
+      "r2_mean": -0.98,
+      "match_mean": 0.003
+    }
+  },
+  {
+    "A": "HuggingFaceTB/SmolLM2-1.7B",
+    "B": "Qwen/Qwen2.5-1.5B",
+    "b_native_auroc": 0.992,
+    "b_val_probe": {
+      "auroc": 0.987,
+      "ci95": [
+        0.98,
+        0.993
+      ],
+      "per_fold": [
+        0.983,
+        0.998,
+        0.984,
+        0.991,
+        0.98
+      ],
+      "tpr_at_5fpr": 0.935
+    },
+    "key": {
+      "auroc": 0.965,
+      "ci95": [
+        0.951,
+        0.977
+      ],
+      "per_fold": [
+        0.99,
+        0.975,
+        0.975,
+        0.903,
+        0.981
+      ],
+      "tpr_at_5fpr": 0.878,
+      "share_kept": 0.945,
+      "val_auroc_mean": 0.985,
+      "b_layers": [
+        7,
+        27,
+        6,
+        2,
+        5
+      ],
+      "r2_mean": 0.194,
+      "match_mean": 0.628
+    },
+    "ridge": {
+      "auroc": 0.995,
+      "ci95": [
+        0.991,
+        0.998
+      ],
+      "per_fold": [
+        0.996,
+        0.998,
+        0.994,
+        0.99,
+        0.996
+      ],
+      "tpr_at_5fpr": 0.973,
+      "share_kept": 1.006,
+      "val_auroc_mean": 0.999,
+      "b_layers": [
+        12,
+        11,
+        5,
+        3,
+        4
+      ],
+      "r2_mean": 0.511,
+      "match_mean": 0.66
+    },
+    "random": {
+      "auroc": 0.747,
+      "ci95": [
+        0.709,
+        0.785
+      ],
+      "per_fold": [
+        0.821,
+        0.688,
+        0.83,
+        0.579,
+        0.818
+      ],
+      "tpr_at_5fpr": 0.36,
+      "share_kept": 0.502,
+      "val_auroc_mean": 0.772,
+      "b_layers": [
+        19,
+        13,
+        13,
+        4,
+        8
+      ],
+      "r2_mean": -0.292,
+      "match_mean": 0.005
+    },
+    "shuffled": {
+      "auroc": 0.592,
+      "ci95": [
+        0.548,
+        0.637
+      ],
+      "per_fold": [
+        0.629,
+        0.483,
+        0.549,
+        0.598,
+        0.7
+      ],
+      "tpr_at_5fpr": 0.091,
+      "share_kept": 0.187,
+      "val_auroc_mean": 0.623,
+      "b_layers": [
+        5,
+        28,
+        27,
+        16,
+        28
+      ],
+      "r2_mean": -0.985,
+      "match_mean": 0.005
+    }
+  },
+  {
+    "A": "HuggingFaceTB/SmolLM2-1.7B",
+    "B": "allenai/OLMo-2-0425-1B",
+    "b_native_auroc": 0.988,
+    "b_val_probe": {
+      "auroc": 0.983,
+      "ci95": [
+        0.974,
+        0.99
+      ],
+      "per_fold": [
+        0.975,
+        0.991,
+        0.975,
+        0.997,
+        0.976
+      ],
+      "tpr_at_5fpr": 0.917
+    },
+    "key": {
+      "auroc": 0.949,
+      "ci95": [
+        0.932,
+        0.964
+      ],
+      "per_fold": [
+        0.958,
+        0.957,
+        0.982,
+        0.915,
+        0.935
+      ],
+      "tpr_at_5fpr": 0.818,
+      "share_kept": 0.92,
+      "val_auroc_mean": 0.962,
+      "b_layers": [
+        5,
+        9,
+        7,
+        12,
+        7
+      ],
+      "r2_mean": 0.213,
+      "match_mean": 0.553
+    },
+    "ridge": {
+      "auroc": 0.993,
+      "ci95": [
+        0.989,
+        0.997
+      ],
+      "per_fold": [
+        0.997,
+        0.999,
+        0.992,
+        0.99,
+        0.988
+      ],
+      "tpr_at_5fpr": 0.966,
+      "share_kept": 1.01,
+      "val_auroc_mean": 0.997,
+      "b_layers": [
+        11,
+        9,
+        10,
+        2,
+        5
+      ],
+      "r2_mean": 0.451,
+      "match_mean": 0.703
+    },
+    "random": {
+      "auroc": 0.703,
+      "ci95": [
+        0.662,
+        0.741
+      ],
+      "per_fold": [
+        0.617,
+        0.781,
+        0.639,
+        0.751,
+        0.727
+      ],
+      "tpr_at_5fpr": 0.251,
+      "share_kept": 0.416,
+      "val_auroc_mean": 0.702,
+      "b_layers": [
+        5,
+        5,
+        2,
+        2,
+        14
+      ],
+      "r2_mean": -0.219,
+      "match_mean": 0.003
+    },
+    "shuffled": {
+      "auroc": 0.597,
+      "ci95": [
+        0.554,
+        0.641
+      ],
+      "per_fold": [
+        0.594,
+        0.5,
+        0.603,
+        0.647,
+        0.638
+      ],
+      "tpr_at_5fpr": 0.106,
+      "share_kept": 0.199,
+      "val_auroc_mean": 0.594,
+      "b_layers": [
+        4,
+        16,
+        16,
+        9,
+        8
+      ],
+      "r2_mean": -0.937,
+      "match_mean": 0.006
+    }
+  },
+  {
+    "A": "allenai/OLMo-2-0425-1B",
+    "B": "Qwen/Qwen2.5-1.5B",
+    "b_native_auroc": 0.992,
+    "b_val_probe": {
+      "auroc": 0.987,
+      "ci95": [
+        0.98,
+        0.993
+      ],
+      "per_fold": [
+        0.983,
+        0.998,
+        0.984,
+        0.991,
+        0.98
+      ],
+      "tpr_at_5fpr": 0.935
+    },
+    "key": {
+      "auroc": 0.984,
+      "ci95": [
+        0.977,
+        0.991
+      ],
+      "per_fold": [
+        0.973,
+        0.982,
+        0.983,
+        0.993,
+        0.991
+      ],
+      "tpr_at_5fpr": 0.916,
+      "share_kept": 0.984,
+      "val_auroc_mean": 0.99,
+      "b_layers": [
+        9,
+        12,
+        21,
+        21,
+        4
+      ],
+      "r2_mean": 0.162,
+      "match_mean": 0.562
+    },
+    "ridge": {
+      "auroc": 0.995,
+      "ci95": [
+        0.991,
+        0.998
+      ],
+      "per_fold": [
+        0.996,
+        0.998,
+        0.992,
+        0.994,
+        0.996
+      ],
+      "tpr_at_5fpr": 0.981,
+      "share_kept": 1.006,
+      "val_auroc_mean": 1.0,
+      "b_layers": [
+        9,
+        25,
+        5,
+        3,
+        5
+      ],
+      "r2_mean": 0.49,
+      "match_mean": 0.654
+    },
+    "random": {
+      "auroc": 0.655,
+      "ci95": [
+        0.611,
+        0.699
+      ],
+      "per_fold": [
+        0.712,
+        0.592,
+        0.548,
+        0.615,
+        0.807
+      ],
+      "tpr_at_5fpr": 0.235,
+      "share_kept": 0.315,
+      "val_auroc_mean": 0.685,
+      "b_layers": [
+        12,
+        19,
+        14,
+        3,
+        9
+      ],
+      "r2_mean": -0.29,
+      "match_mean": 0.003
+    },
+    "shuffled": {
+      "auroc": 0.593,
+      "ci95": [
+        0.55,
+        0.635
+      ],
+      "per_fold": [
+        0.548,
+        0.496,
+        0.651,
+        0.651,
+        0.617
+      ],
+      "tpr_at_5fpr": 0.164,
+      "share_kept": 0.189,
+      "val_auroc_mean": 0.606,
+      "b_layers": [
+        5,
+        1,
+        20,
+        19,
+        26
+      ],
+      "r2_mean": -1.009,
+      "match_mean": 0.003
+    }
+  },
+  {
+    "A": "allenai/OLMo-2-0425-1B",
+    "B": "HuggingFaceTB/SmolLM2-1.7B",
+    "b_native_auroc": 0.992,
+    "b_val_probe": {
+      "auroc": 0.984,
+      "ci95": [
+        0.975,
+        0.991
+      ],
+      "per_fold": [
+        0.974,
+        0.985,
+        0.978,
+        0.998,
+        0.982
+      ],
+      "tpr_at_5fpr": 0.928
+    },
+    "key": {
+      "auroc": 0.975,
+      "ci95": [
+        0.965,
+        0.984
+      ],
+      "per_fold": [
+        0.973,
+        0.979,
+        0.958,
+        0.992,
+        0.975
+      ],
+      "tpr_at_5fpr": 0.871,
+      "share_kept": 0.965,
+      "val_auroc_mean": 0.99,
+      "b_layers": [
+        4,
+        7,
+        8,
+        8,
+        16
+      ],
+      "r2_mean": 0.323,
+      "match_mean": 0.683
+    },
+    "ridge": {
+      "auroc": 0.993,
+      "ci95": [
+        0.989,
+        0.997
+      ],
+      "per_fold": [
+        0.993,
+        1.0,
+        0.981,
+        0.996,
+        0.996
+      ],
+      "tpr_at_5fpr": 0.962,
+      "share_kept": 1.002,
+      "val_auroc_mean": 0.999,
+      "b_layers": [
+        18,
+        16,
+        3,
+        20,
+        18
+      ],
+      "r2_mean": 0.512,
+      "match_mean": 0.66
+    },
+    "random": {
+      "auroc": 0.688,
+      "ci95": [
+        0.647,
+        0.727
+      ],
+      "per_fold": [
+        0.632,
+        0.744,
+        0.549,
+        0.71,
+        0.804
+      ],
+      "tpr_at_5fpr": 0.182,
+      "share_kept": 0.382,
+      "val_auroc_mean": 0.705,
+      "b_layers": [
+        24,
+        2,
+        17,
+        5,
+        1
+      ],
+      "r2_mean": -0.217,
+      "match_mean": 0.017
+    },
+    "shuffled": {
+      "auroc": 0.602,
+      "ci95": [
+        0.559,
+        0.645
+      ],
+      "per_fold": [
+        0.65,
+        0.569,
+        0.693,
+        0.544,
+        0.556
+      ],
+      "tpr_at_5fpr": 0.133,
+      "share_kept": 0.207,
+      "val_auroc_mean": 0.639,
+      "b_layers": [
+        24,
+        24,
+        21,
+        11,
+        24
+      ],
+      "r2_mean": -1.008,
+      "match_mean": 0.003
+    }
+  }
+]

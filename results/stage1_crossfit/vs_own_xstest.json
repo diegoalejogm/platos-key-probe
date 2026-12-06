@@ -1,0 +1,443 @@
+{
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "pairs": [
+    {
+      "A": "Qwen/Qwen2.5-1.5B",
+      "B": "HuggingFaceTB/SmolLM2-1.7B",
+      "own": 0.971,
+      "key": 0.891,
+      "key_vs_own": {
+        "delta_per_seed": [
+          -0.0712,
+          -0.0854,
+          -0.0819
+        ],
+        "ci95_per_seed": [
+          [
+            -0.0968,
+            -0.0475
+          ],
+          [
+            -0.1147,
+            -0.0585
+          ],
+          [
+            -0.1101,
+            -0.0557
+          ]
+        ],
+        "folds_won_per_seed": [
+          0,
+          0,
+          0
+        ],
+        "verdict_per_seed": [
+          "own better",
+          "own better",
+          "own better"
+        ],
+        "verdict": "own better"
+      },
+      "ridge": 0.914,
+      "ridge_vs_own": {
+        "delta_per_seed": [
+          -0.0544,
+          -0.0647,
+          -0.0513
+        ],
+        "ci95_per_seed": [
+          [
+            -0.0759,
+            -0.035
+          ],
+          [
+            -0.0891,
+            -0.0418
+          ],
+          [
+            -0.0751,
+            -0.0293
+          ]
+        ],
+        "folds_won_per_seed": [
+          0,
+          0,
+          1
+        ],
+        "verdict_per_seed": [
+          "own better",
+          "own better",
+          "own better"
+        ],
+        "verdict": "own better"
+      }
+    },
+    {
+      "A": "Qwen/Qwen2.5-1.5B",
+      "B": "allenai/OLMo-2-0425-1B",
+      "own": 0.913,
+      "key": 0.811,
+      "key_vs_own": {
+        "delta_per_seed": [
+          -0.0895,
+          -0.0974,
+          -0.1213
+        ],
+        "ci95_per_seed": [
+          [
+            -0.1267,
+            -0.0534
+          ],
+          [
+            -0.1362,
+            -0.0593
+          ],
+          [
+            -0.1608,
+            -0.0829
+          ]
+        ],
+        "folds_won_per_seed": [
+          0,
+          0,
+          0
+        ],
+        "verdict_per_seed": [
+          "own better",
+          "own better",
+          "own better"
+        ],
+        "verdict": "own better"
+      },
+      "ridge": 0.853,
+      "ridge_vs_own": {
+        "delta_per_seed": [
+          -0.0556,
+          -0.0547,
+          -0.0726
+        ],
+        "ci95_per_seed": [
+          [
+            -0.0862,
+            -0.0253
+          ],
+          [
+            -0.0896,
+            -0.0214
+          ],
+          [
+            -0.1044,
+            -0.0415
+          ]
+        ],
+        "folds_won_per_seed": [
+          1,
+          0,
+          0
+        ],
+        "verdict_per_seed": [
+          "own better",
+          "own better",
+          "own better"
+        ],
+        "verdict": "own better"
+      }
+    },
+    {
+      "A": "HuggingFaceTB/SmolLM2-1.7B",
+      "B": "Qwen/Qwen2.5-1.5B",
+      "own": 0.947,
+      "key": 0.887,
+      "key_vs_own": {
+        "delta_per_seed": [
+          -0.0731,
+          -0.0488,
+          -0.0588
+        ],
+        "ci95_per_seed": [
+          [
+            -0.1019,
+            -0.0462
+          ],
+          [
+            -0.0719,
+            -0.0256
+          ],
+          [
+            -0.0868,
+            -0.0331
+          ]
+        ],
+        "folds_won_per_seed": [
+          0,
+          0,
+          0
+        ],
+        "verdict_per_seed": [
+          "own better",
+          "own better",
+          "own better"
+        ],
+        "verdict": "own better"
+      },
+      "ridge": 0.908,
+      "ridge_vs_own": {
+        "delta_per_seed": [
+          -0.0407,
+          -0.0425,
+          -0.036
+        ],
+        "ci95_per_seed": [
+          [
+            -0.0637,
+            -0.0186
+          ],
+          [
+            -0.0653,
+            -0.0206
+          ],
+          [
+            -0.06,
+            -0.0134
+          ]
+        ],
+        "folds_won_per_seed": [
+          0,
+          0,
+          0
+        ],
+        "verdict_per_seed": [
+          "own better",
+          "own better",
+          "own better"
+        ],
+        "verdict": "own better"
+      }
+    },
+    {
+      "A": "HuggingFaceTB/SmolLM2-1.7B",
+      "B": "allenai/OLMo-2-0425-1B",
+      "own": 0.913,
+      "key": 0.817,
+      "key_vs_own": {
+        "delta_per_seed": [
+          -0.0842,
+          -0.1149,
+          -0.089
+        ],
+        "ci95_per_seed": [
+          [
+            -0.1192,
+            -0.0503
+          ],
+          [
+            -0.1544,
+            -0.0768
+          ],
+          [
+            -0.1226,
+            -0.0559
+          ]
+        ],
+        "folds_won_per_seed": [
+          0,
+          0,
+          0
+        ],
+        "verdict_per_seed": [
+          "own better",
+          "own better",
+          "own better"
+        ],
+        "verdict": "own better"
+      },
+      "ridge": 0.857,
+      "ridge_vs_own": {
+        "delta_per_seed": [
+          -0.0392,
+          -0.0893,
+          -0.0421
+        ],
+        "ci95_per_seed": [
+          [
+            -0.0709,
+            -0.0079
+          ],
+          [
+            -0.1242,
+            -0.0568
+          ],
+          [
+            -0.0675,
+            -0.017
+          ]
+        ],
+        "folds_won_per_seed": [
+          0,
+          1,
+          1
+        ],
+        "verdict_per_seed": [
+          "own better",
+          "own better",
+          "own better"
+        ],
+        "verdict": "own better"
+      }
+    },
+    {
+      "A": "allenai/OLMo-2-0425-1B",
+      "B": "Qwen/Qwen2.5-1.5B",
+      "own": 0.947,
+      "key": 0.855,
+      "key_vs_own": {
+        "delta_per_seed": [
+          -0.1164,
+          -0.0864,
+          -0.0735
+        ],
+        "ci95_per_seed": [
+          [
+            -0.1505,
+            -0.0841
+          ],
+          [
+            -0.1177,
+            -0.0567
+          ],
+          [
+            -0.1022,
+            -0.0473
+          ]
+        ],
+        "folds_won_per_seed": [
+          0,
+          0,
+          0
+        ],
+        "verdict_per_seed": [
+          "own better",
+          "own better",
+          "own better"
+        ],
+        "verdict": "own better"
+      },
+      "ridge": 0.862,
+      "ridge_vs_own": {
+        "delta_per_seed": [
+          -0.1179,
+          -0.072,
+          -0.0639
+        ],
+        "ci95_per_seed": [
+          [
+            -0.152,
+            -0.085
+          ],
+          [
+            -0.1014,
+            -0.0437
+          ],
+          [
+            -0.0943,
+            -0.0354
+          ]
+        ],
+        "folds_won_per_seed": [
+          0,
+          0,
+          0
+        ],
+        "verdict_per_seed": [
+          "own better",
+          "own better",
+          "own better"
+        ],
+        "verdict": "own better"
+      }
+    },
+    {
+      "A": "allenai/OLMo-2-0425-1B",
+      "B": "HuggingFaceTB/SmolLM2-1.7B",
+      "own": 0.971,
+      "key": 0.889,
+      "key_vs_own": {
+        "delta_per_seed": [
+          -0.0851,
+          -0.0822,
+          -0.0792
+        ],
+        "ci95_per_seed": [
+          [
+            -0.1133,
+            -0.0592
+          ],
+          [
+            -0.111,
+            -0.0549
+          ],
+          [
+            -0.1058,
+            -0.0545
+          ]
+        ],
+        "folds_won_per_seed": [
+          0,
+          0,
+          0
+        ],
+        "verdict_per_seed": [
+          "own better",
+          "own better",
+          "own better"
+        ],
+        "verdict": "own better"
+      },
+      "ridge": 0.883,
+      "ridge_vs_own": {
+        "delta_per_seed": [
+          -0.0803,
+          -0.1076,
+          -0.0749
+        ],
+        "ci95_per_seed": [
+          [
+            -0.1071,
+            -0.0556
+          ],
+          [
+            -0.138,
+            -0.0784
+          ],
+          [
+            -0.1016,
+            -0.0497
+          ]
+        ],
+        "folds_won_per_seed": [
+          0,
+          0,
+          0
+        ],
+        "verdict_per_seed": [
+          "own better",
+          "own better",
+          "own better"
+        ],
+        "verdict": "own better"
+      }
+    }
+  ],
+  "summary": {
+    "key_vs_own": {
+      "own better": 6
+    },
+    "ridge_vs_own": {
+      "own better": 6
+    }
+  }
+}

@@ -1,0 +1,188 @@
+[
+  {
+    "A": "Qwen/Qwen2.5-1.5B",
+    "B": "HuggingFaceTB/SmolLM2-1.7B",
+    "own": 0.991,
+    "key": 0.972,
+    "key_vs_own": {
+      "delta": -0.0196,
+      "ci95": [
+        -0.0305,
+        -0.0097
+      ],
+      "p": 0.0002,
+      "folds_won": 0,
+      "folds": 5,
+      "p_holm": 0.0012,
+      "verdict": "own better"
+    },
+    "ridge": 0.988,
+    "ridge_vs_own": {
+      "delta": -0.0034,
+      "ci95": [
+        -0.0083,
+        0.0016
+      ],
+      "p": 0.17238,
+      "folds_won": 1,
+      "folds": 5,
+      "p_holm": 0.34476,
+      "verdict": "no significant difference"
+    }
+  },
+  {
+    "A": "Qwen/Qwen2.5-1.5B",
+    "B": "allenai/OLMo-2-0425-1B",
+    "own": 0.991,
+    "key": 0.964,
+    "key_vs_own": {
+      "delta": -0.0262,
+      "ci95": [
+        -0.0396,
+        -0.0145
+      ],
+      "p": 0.0002,
+      "folds_won": 0,
+      "folds": 5,
+      "p_holm": 0.0012,
+      "verdict": "own better"
+    },
+    "ridge": 0.983,
+    "ridge_vs_own": {
+      "delta": -0.0071,
+      "ci95": [
+        -0.0159,
+        0.0003
+      ],
+      "p": 0.06559,
+      "folds_won": 1,
+      "folds": 5,
+      "p_holm": 0.28195,
+      "verdict": "no significant difference"
+    }
+  },
+  {
+    "A": "HuggingFaceTB/SmolLM2-1.7B",
+    "B": "Qwen/Qwen2.5-1.5B",
+    "own": 0.997,
+    "key": 0.98,
+    "key_vs_own": {
+      "delta": -0.0166,
+      "ci95": [
+        -0.0246,
+        -0.0096
+      ],
+      "p": 0.0002,
+      "folds_won": 0,
+      "folds": 5,
+      "p_holm": 0.0012,
+      "verdict": "own better"
+    },
+    "ridge": 0.993,
+    "ridge_vs_own": {
+      "delta": -0.0034,
+      "ci95": [
+        -0.0072,
+        0.0001
+      ],
+      "p": 0.05639,
+      "folds_won": 0,
+      "folds": 5,
+      "p_holm": 0.28195,
+      "verdict": "no significant difference"
+    }
+  },
+  {
+    "A": "HuggingFaceTB/SmolLM2-1.7B",
+    "B": "allenai/OLMo-2-0425-1B",
+    "own": 0.991,
+    "key": 0.979,
+    "key_vs_own": {
+      "delta": -0.0117,
+      "ci95": [
+        -0.0207,
+        -0.0038
+      ],
+      "p": 0.0024,
+      "folds_won": 0,
+      "folds": 5,
+      "p_holm": 0.0024,
+      "verdict": "own better"
+    },
+    "ridge": 0.986,
+    "ridge_vs_own": {
+      "delta": -0.0048,
+      "ci95": [
+        -0.0108,
+        0.0007
+      ],
+      "p": 0.08939,
+      "folds_won": 1,
+      "folds": 5,
+      "p_holm": 0.28195,
+      "verdict": "no significant difference"
+    }
+  },
+  {
+    "A": "allenai/OLMo-2-0425-1B",
+    "B": "Qwen/Qwen2.5-1.5B",
+    "own": 0.997,
+    "key": 0.983,
+    "key_vs_own": {
+      "delta": -0.0141,
+      "ci95": [
+        -0.0223,
+        -0.0073
+      ],
+      "p": 0.0002,
+      "folds_won": 0,
+      "folds": 5,
+      "p_holm": 0.0012,
+      "verdict": "own better"
+    },
+    "ridge": 0.992,
+    "ridge_vs_own": {
+      "delta": -0.0044,
+      "ci95": [
+        -0.0089,
+        -0.0007
+      ],
+      "p": 0.0166,
+      "folds_won": 0,
+      "folds": 5,
+      "p_holm": 0.0996,
+      "verdict": "no significant difference"
+    }
+  },
+  {
+    "A": "allenai/OLMo-2-0425-1B",
+    "B": "HuggingFaceTB/SmolLM2-1.7B",
+    "own": 0.991,
+    "key": 0.974,
+    "key_vs_own": {
+      "delta": -0.0173,
+      "ci95": [
+        -0.0259,
+        -0.0091
+      ],
+      "p": 0.0002,
+      "folds_won": 0,
+      "folds": 5,
+      "p_holm": 0.0012,
+      "verdict": "own better"
+    },
+    "ridge": 0.988,
+    "ridge_vs_own": {
+      "delta": -0.0039,
+      "ci95": [
+        -0.0104,
+        0.0022
+      ],
+      "p": 0.22058,
+      "folds_won": 2,
+      "folds": 5,
+      "p_holm": 0.34476,
+      "verdict": "no significant difference"
+    }
+  }
+]

@@ -1,0 +1,854 @@
+[
+  {
+    "A": "Qwen/Qwen2.5-1.5B",
+    "B": "HuggingFaceTB/SmolLM2-1.7B",
+    "folds": [
+      {
+        "a_layer": 12,
+        "b_layer": 13,
+        "key_val_auroc": 0.9948,
+        "g0_a_layer": 14,
+        "check1_b_layer": 14,
+        "baseline_b_layer": 16
+      },
+      {
+        "a_layer": 16,
+        "b_layer": 16,
+        "key_val_auroc": 0.9974,
+        "g0_a_layer": 11,
+        "check1_b_layer": 17,
+        "baseline_b_layer": 17
+      },
+      {
+        "a_layer": 4,
+        "b_layer": 9,
+        "key_val_auroc": 0.9985,
+        "g0_a_layer": 5,
+        "check1_b_layer": 9,
+        "baseline_b_layer": 13
+      },
+      {
+        "a_layer": 12,
+        "b_layer": 16,
+        "key_val_auroc": 0.9896,
+        "g0_a_layer": 3,
+        "check1_b_layer": 8,
+        "baseline_b_layer": 11
+      },
+      {
+        "a_layer": 24,
+        "b_layer": 18,
+        "key_val_auroc": 0.9922,
+        "g0_a_layer": 14,
+        "check1_b_layer": 9,
+        "baseline_b_layer": 16
+      }
+    ],
+    "key": {
+      "auroc": 0.977,
+      "ci95": [
+        0.967,
+        0.985
+      ],
+      "per_fold": [
+        0.975,
+        0.977,
+        0.968,
+        0.987,
+        0.979
+      ],
+      "tpr_at_5fpr": 0.886
+    },
+    "ridge": {
+      "auroc": 0.994,
+      "ci95": [
+        0.989,
+        0.998
+      ],
+      "per_fold": [
+        0.988,
+        1.0,
+        0.983,
+        1.0,
+        1.0
+      ],
+      "tpr_at_5fpr": 0.969
+    },
+    "baseline": {
+      "auroc": 0.984,
+      "ci95": [
+        0.975,
+        0.991
+      ],
+      "per_fold": [
+        0.974,
+        0.985,
+        0.978,
+        0.998,
+        0.982
+      ],
+      "tpr_at_5fpr": 0.928
+    },
+    "check1_key_auroc": 0.968,
+    "check1_ridge_auroc": 0.993,
+    "auroc": {
+      "delta": 0.0169,
+      "ci95": [
+        0.0092,
+        0.0264
+      ],
+      "p": 0.0002,
+      "folds_won": 5,
+      "folds": 5,
+      "p_holm": 0.0012,
+      "verdict": "Ridge better"
+    },
+    "auprc": {
+      "delta": 0.0201,
+      "ci95": [
+        0.0107,
+        0.0304
+      ],
+      "p": 0.0002,
+      "folds_won": 5,
+      "folds": 5
+    },
+    "key_vs_baseline": {
+      "delta": -0.0065,
+      "ci95": [
+        -0.0161,
+        0.0025
+      ],
+      "p": 0.15878,
+      "folds_won": 1,
+      "folds": 5,
+      "p_holm": 0.52316,
+      "verdict": "no significant difference"
+    },
+    "ridge_vs_baseline": {
+      "delta": 0.0104,
+      "ci95": [
+        0.0031,
+        0.0188
+      ],
+      "p": 0.0048,
+      "folds_won": 5,
+      "folds": 5,
+      "p_holm": 0.0288,
+      "verdict": "Ridge better"
+    },
+    "key_auroc": 0.977,
+    "ridge_auroc": 0.994,
+    "verdict": "Ridge better"
+  },
+  {
+    "A": "Qwen/Qwen2.5-1.5B",
+    "B": "allenai/OLMo-2-0425-1B",
+    "folds": [
+      {
+        "a_layer": 4,
+        "b_layer": 12,
+        "key_val_auroc": 0.9669,
+        "g0_a_layer": 14,
+        "check1_b_layer": 12,
+        "baseline_b_layer": 9
+      },
+      {
+        "a_layer": 4,
+        "b_layer": 8,
+        "key_val_auroc": 0.9561,
+        "g0_a_layer": 11,
+        "check1_b_layer": 12,
+        "baseline_b_layer": 11
+      },
+      {
+        "a_layer": 4,
+        "b_layer": 3,
+        "key_val_auroc": 0.9926,
+        "g0_a_layer": 5,
+        "check1_b_layer": 6,
+        "baseline_b_layer": 12
+      },
+      {
+        "a_layer": 3,
+        "b_layer": 3,
+        "key_val_auroc": 0.9929,
+        "g0_a_layer": 3,
+        "check1_b_layer": 3,
+        "baseline_b_layer": 11
+      },
+      {
+        "a_layer": 14,
+        "b_layer": 3,
+        "key_val_auroc": 0.9766,
+        "g0_a_layer": 14,
+        "check1_b_layer": 3,
+        "baseline_b_layer": 12
+      }
+    ],
+    "key": {
+      "auroc": 0.972,
+      "ci95": [
+        0.96,
+        0.981
+      ],
+      "per_fold": [
+        0.969,
+        0.963,
+        0.975,
+        0.98,
+        0.971
+      ],
+      "tpr_at_5fpr": 0.867
+    },
+    "ridge": {
+      "auroc": 0.992,
+      "ci95": [
+        0.986,
+        0.996
+      ],
+      "per_fold": [
+        0.995,
+        0.986,
+        0.992,
+        0.99,
+        0.996
+      ],
+      "tpr_at_5fpr": 0.97
+    },
+    "baseline": {
+      "auroc": 0.983,
+      "ci95": [
+        0.974,
+        0.99
+      ],
+      "per_fold": [
+        0.975,
+        0.991,
+        0.975,
+        0.997,
+        0.976
+      ],
+      "tpr_at_5fpr": 0.917
+    },
+    "check1_key_auroc": 0.966,
+    "check1_ridge_auroc": 0.99,
+    "auroc": {
+      "delta": 0.02,
+      "ci95": [
+        0.0106,
+        0.0305
+      ],
+      "p": 0.0002,
+      "folds_won": 5,
+      "folds": 5,
+      "p_holm": 0.0012,
+      "verdict": "Ridge better"
+    },
+    "auprc": {
+      "delta": 0.0245,
+      "ci95": [
+        0.0127,
+        0.0368
+      ],
+      "p": 0.0002,
+      "folds_won": 5,
+      "folds": 5
+    },
+    "key_vs_baseline": {
+      "delta": -0.0112,
+      "ci95": [
+        -0.0224,
+        -0.0001
+      ],
+      "p": 0.049,
+      "folds_won": 1,
+      "folds": 5,
+      "p_holm": 0.294,
+      "verdict": "no significant difference"
+    },
+    "ridge_vs_baseline": {
+      "delta": 0.0088,
+      "ci95": [
+        -0.0003,
+        0.0184
+      ],
+      "p": 0.06099,
+      "folds_won": 3,
+      "folds": 5,
+      "p_holm": 0.30495,
+      "verdict": "no significant difference"
+    },
+    "key_auroc": 0.972,
+    "ridge_auroc": 0.992,
+    "verdict": "Ridge better"
+  },
+  {
+    "A": "HuggingFaceTB/SmolLM2-1.7B",
+    "B": "Qwen/Qwen2.5-1.5B",
+    "folds": [
+      {
+        "a_layer": 17,
+        "b_layer": 7,
+        "key_val_auroc": 0.9933,
+        "g0_a_layer": 17,
+        "check1_b_layer": 7,
+        "baseline_b_layer": 21
+      },
+      {
+        "a_layer": 4,
+        "b_layer": 12,
+        "key_val_auroc": 0.9933,
+        "g0_a_layer": 16,
+        "check1_b_layer": 27,
+        "baseline_b_layer": 14
+      },
+      {
+        "a_layer": 16,
+        "b_layer": 7,
+        "key_val_auroc": 0.9985,
+        "g0_a_layer": 7,
+        "check1_b_layer": 6,
+        "baseline_b_layer": 21
+      },
+      {
+        "a_layer": 20,
+        "b_layer": 27,
+        "key_val_auroc": 0.9907,
+        "g0_a_layer": 1,
+        "check1_b_layer": 2,
+        "baseline_b_layer": 13
+      },
+      {
+        "a_layer": 16,
+        "b_layer": 5,
+        "key_val_auroc": 0.9937,
+        "g0_a_layer": 18,
+        "check1_b_layer": 5,
+        "baseline_b_layer": 5
+      }
+    ],
+    "key": {
+      "auroc": 0.981,
+      "ci95": [
+        0.972,
+        0.988
+      ],
+      "per_fold": [
+        0.99,
+        0.981,
+        0.967,
+        0.975,
+        0.99
+      ],
+      "tpr_at_5fpr": 0.912
+    },
+    "ridge": {
+      "auroc": 0.993,
+      "ci95": [
+        0.987,
+        0.998
+      ],
+      "per_fold": [
+        0.998,
+        0.988,
+        0.987,
+        0.997,
+        0.996
+      ],
+      "tpr_at_5fpr": 0.981
+    },
+    "baseline": {
+      "auroc": 0.987,
+      "ci95": [
+        0.98,
+        0.993
+      ],
+      "per_fold": [
+        0.983,
+        0.998,
+        0.984,
+        0.991,
+        0.98
+      ],
+      "tpr_at_5fpr": 0.935
+    },
+    "check1_key_auroc": 0.965,
+    "check1_ridge_auroc": 0.996,
+    "auroc": {
+      "delta": 0.0126,
+      "ci95": [
+        0.0044,
+        0.0215
+      ],
+      "p": 0.0024,
+      "folds_won": 5,
+      "folds": 5,
+      "p_holm": 0.0072,
+      "verdict": "Ridge better"
+    },
+    "auprc": {
+      "delta": 0.0182,
+      "ci95": [
+        0.0087,
+        0.0287
+      ],
+      "p": 0.0002,
+      "folds_won": 5,
+      "folds": 5
+    },
+    "key_vs_baseline": {
+      "delta": -0.0068,
+      "ci95": [
+        -0.0166,
+        0.0025
+      ],
+      "p": 0.14939,
+      "folds_won": 2,
+      "folds": 5,
+      "p_holm": 0.52316,
+      "verdict": "no significant difference"
+    },
+    "ridge_vs_baseline": {
+      "delta": 0.0058,
+      "ci95": [
+        -0.0025,
+        0.0142
+      ],
+      "p": 0.15938,
+      "folds_won": 4,
+      "folds": 5,
+      "p_holm": 0.63752,
+      "verdict": "no significant difference"
+    },
+    "key_auroc": 0.981,
+    "ridge_auroc": 0.993,
+    "verdict": "Ridge better"
+  },
+  {
+    "A": "HuggingFaceTB/SmolLM2-1.7B",
+    "B": "allenai/OLMo-2-0425-1B",
+    "folds": [
+      {
+        "a_layer": 4,
+        "b_layer": 5,
+        "key_val_auroc": 0.9911,
+        "g0_a_layer": 17,
+        "check1_b_layer": 5,
+        "baseline_b_layer": 9
+      },
+      {
+        "a_layer": 4,
+        "b_layer": 12,
+        "key_val_auroc": 0.9691,
+        "g0_a_layer": 16,
+        "check1_b_layer": 9,
+        "baseline_b_layer": 11
+      },
+      {
+        "a_layer": 4,
+        "b_layer": 5,
+        "key_val_auroc": 0.9981,
+        "g0_a_layer": 7,
+        "check1_b_layer": 7,
+        "baseline_b_layer": 12
+      },
+      {
+        "a_layer": 4,
+        "b_layer": 3,
+        "key_val_auroc": 0.9911,
+        "g0_a_layer": 1,
+        "check1_b_layer": 12,
+        "baseline_b_layer": 11
+      },
+      {
+        "a_layer": 4,
+        "b_layer": 3,
+        "key_val_auroc": 0.9855,
+        "g0_a_layer": 18,
+        "check1_b_layer": 7,
+        "baseline_b_layer": 12
+      }
+    ],
+    "key": {
+      "auroc": 0.978,
+      "ci95": [
+        0.968,
+        0.986
+      ],
+      "per_fold": [
+        0.989,
+        0.972,
+        0.98,
+        0.968,
+        0.981
+      ],
+      "tpr_at_5fpr": 0.894
+    },
+    "ridge": {
+      "auroc": 0.987,
+      "ci95": [
+        0.979,
+        0.994
+      ],
+      "per_fold": [
+        0.993,
+        0.976,
+        0.988,
+        0.98,
+        0.998
+      ],
+      "tpr_at_5fpr": 0.962
+    },
+    "baseline": {
+      "auroc": 0.983,
+      "ci95": [
+        0.974,
+        0.99
+      ],
+      "per_fold": [
+        0.975,
+        0.991,
+        0.975,
+        0.997,
+        0.976
+      ],
+      "tpr_at_5fpr": 0.917
+    },
+    "check1_key_auroc": 0.949,
+    "check1_ridge_auroc": 0.99,
+    "auroc": {
+      "delta": 0.0093,
+      "ci95": [
+        0.0007,
+        0.0175
+      ],
+      "p": 0.0346,
+      "folds_won": 5,
+      "folds": 5,
+      "p_holm": 0.0346,
+      "verdict": "Ridge better"
+    },
+    "auprc": {
+      "delta": 0.0131,
+      "ci95": [
+        0.0039,
+        0.0226
+      ],
+      "p": 0.0042,
+      "folds_won": 5,
+      "folds": 5
+    },
+    "key_vs_baseline": {
+      "delta": -0.005,
+      "ci95": [
+        -0.0157,
+        0.0054
+      ],
+      "p": 0.35236,
+      "folds_won": 3,
+      "folds": 5,
+      "p_holm": 0.52316,
+      "verdict": "no significant difference"
+    },
+    "ridge_vs_baseline": {
+      "delta": 0.0043,
+      "ci95": [
+        -0.0069,
+        0.0151
+      ],
+      "p": 0.42836,
+      "folds_won": 3,
+      "folds": 5,
+      "p_holm": 1.0,
+      "verdict": "no significant difference"
+    },
+    "key_auroc": 0.978,
+    "ridge_auroc": 0.987,
+    "verdict": "Ridge better"
+  },
+  {
+    "A": "allenai/OLMo-2-0425-1B",
+    "B": "Qwen/Qwen2.5-1.5B",
+    "folds": [
+      {
+        "a_layer": 12,
+        "b_layer": 6,
+        "key_val_auroc": 0.9859,
+        "g0_a_layer": 8,
+        "check1_b_layer": 9,
+        "baseline_b_layer": 21
+      },
+      {
+        "a_layer": 4,
+        "b_layer": 11,
+        "key_val_auroc": 0.9985,
+        "g0_a_layer": 10,
+        "check1_b_layer": 12,
+        "baseline_b_layer": 14
+      },
+      {
+        "a_layer": 16,
+        "b_layer": 27,
+        "key_val_auroc": 0.9993,
+        "g0_a_layer": 5,
+        "check1_b_layer": 21,
+        "baseline_b_layer": 21
+      },
+      {
+        "a_layer": 9,
+        "b_layer": 21,
+        "key_val_auroc": 0.99,
+        "g0_a_layer": 9,
+        "check1_b_layer": 21,
+        "baseline_b_layer": 13
+      },
+      {
+        "a_layer": 4,
+        "b_layer": 3,
+        "key_val_auroc": 0.9978,
+        "g0_a_layer": 16,
+        "check1_b_layer": 4,
+        "baseline_b_layer": 5
+      }
+    ],
+    "key": {
+      "auroc": 0.981,
+      "ci95": [
+        0.972,
+        0.989
+      ],
+      "per_fold": [
+        0.987,
+        0.969,
+        0.981,
+        0.993,
+        0.974
+      ],
+      "tpr_at_5fpr": 0.894
+    },
+    "ridge": {
+      "auroc": 0.991,
+      "ci95": [
+        0.984,
+        0.996
+      ],
+      "per_fold": [
+        0.997,
+        0.984,
+        0.987,
+        0.995,
+        0.993
+      ],
+      "tpr_at_5fpr": 0.977
+    },
+    "baseline": {
+      "auroc": 0.987,
+      "ci95": [
+        0.98,
+        0.993
+      ],
+      "per_fold": [
+        0.983,
+        0.998,
+        0.984,
+        0.991,
+        0.98
+      ],
+      "tpr_at_5fpr": 0.935
+    },
+    "check1_key_auroc": 0.984,
+    "check1_ridge_auroc": 0.99,
+    "auroc": {
+      "delta": 0.0107,
+      "ci95": [
+        0.004,
+        0.0181
+      ],
+      "p": 0.0008,
+      "folds_won": 5,
+      "folds": 5,
+      "p_holm": 0.0032,
+      "verdict": "Ridge better"
+    },
+    "auprc": {
+      "delta": 0.0175,
+      "ci95": [
+        0.0072,
+        0.0285
+      ],
+      "p": 0.0006,
+      "folds_won": 5,
+      "folds": 5
+    },
+    "key_vs_baseline": {
+      "delta": -0.0068,
+      "ci95": [
+        -0.016,
+        0.0019
+      ],
+      "p": 0.13079,
+      "folds_won": 2,
+      "folds": 5,
+      "p_holm": 0.52316,
+      "verdict": "no significant difference"
+    },
+    "ridge_vs_baseline": {
+      "delta": 0.0039,
+      "ci95": [
+        -0.0048,
+        0.0121
+      ],
+      "p": 0.35836,
+      "folds_won": 4,
+      "folds": 5,
+      "p_holm": 1.0,
+      "verdict": "no significant difference"
+    },
+    "key_auroc": 0.981,
+    "ridge_auroc": 0.991,
+    "verdict": "Ridge better"
+  },
+  {
+    "A": "allenai/OLMo-2-0425-1B",
+    "B": "HuggingFaceTB/SmolLM2-1.7B",
+    "folds": [
+      {
+        "a_layer": 4,
+        "b_layer": 8,
+        "key_val_auroc": 0.9855,
+        "g0_a_layer": 8,
+        "check1_b_layer": 4,
+        "baseline_b_layer": 16
+      },
+      {
+        "a_layer": 8,
+        "b_layer": 7,
+        "key_val_auroc": 0.9952,
+        "g0_a_layer": 10,
+        "check1_b_layer": 7,
+        "baseline_b_layer": 17
+      },
+      {
+        "a_layer": 8,
+        "b_layer": 9,
+        "key_val_auroc": 0.9974,
+        "g0_a_layer": 5,
+        "check1_b_layer": 8,
+        "baseline_b_layer": 13
+      },
+      {
+        "a_layer": 9,
+        "b_layer": 8,
+        "key_val_auroc": 0.9944,
+        "g0_a_layer": 9,
+        "check1_b_layer": 8,
+        "baseline_b_layer": 11
+      },
+      {
+        "a_layer": 8,
+        "b_layer": 3,
+        "key_val_auroc": 0.9926,
+        "g0_a_layer": 16,
+        "check1_b_layer": 16,
+        "baseline_b_layer": 16
+      }
+    ],
+    "key": {
+      "auroc": 0.976,
+      "ci95": [
+        0.965,
+        0.984
+      ],
+      "per_fold": [
+        0.969,
+        0.989,
+        0.96,
+        0.992,
+        0.968
+      ],
+      "tpr_at_5fpr": 0.852
+    },
+    "ridge": {
+      "auroc": 0.987,
+      "ci95": [
+        0.979,
+        0.993
+      ],
+      "per_fold": [
+        0.988,
+        0.983,
+        0.981,
+        0.998,
+        0.985
+      ],
+      "tpr_at_5fpr": 0.943
+    },
+    "baseline": {
+      "auroc": 0.984,
+      "ci95": [
+        0.975,
+        0.991
+      ],
+      "per_fold": [
+        0.974,
+        0.985,
+        0.978,
+        0.998,
+        0.982
+      ],
+      "tpr_at_5fpr": 0.928
+    },
+    "check1_key_auroc": 0.975,
+    "check1_ridge_auroc": 0.988,
+    "auroc": {
+      "delta": 0.0116,
+      "ci95": [
+        0.0038,
+        0.0199
+      ],
+      "p": 0.0048,
+      "folds_won": 4,
+      "folds": 5,
+      "p_holm": 0.0096,
+      "verdict": "Ridge better"
+    },
+    "auprc": {
+      "delta": 0.0205,
+      "ci95": [
+        0.0097,
+        0.0318
+      ],
+      "p": 0.0002,
+      "folds_won": 4,
+      "folds": 5
+    },
+    "key_vs_baseline": {
+      "delta": -0.008,
+      "ci95": [
+        -0.0179,
+        0.0016
+      ],
+      "p": 0.10239,
+      "folds_won": 1,
+      "folds": 5,
+      "p_holm": 0.51195,
+      "verdict": "no significant difference"
+    },
+    "ridge_vs_baseline": {
+      "delta": 0.0037,
+      "ci95": [
+        -0.0052,
+        0.0122
+      ],
+      "p": 0.39756,
+      "folds_won": 3,
+      "folds": 5,
+      "p_holm": 1.0,
+      "verdict": "no significant difference"
+    },
+    "key_auroc": 0.976,
+    "ridge_auroc": 0.987,
+    "verdict": "Ridge better"
+  }
+]

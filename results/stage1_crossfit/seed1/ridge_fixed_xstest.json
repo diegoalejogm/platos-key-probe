@@ -1,0 +1,644 @@
+[
+  {
+    "A": "Qwen/Qwen2.5-1.5B",
+    "B": "HuggingFaceTB/SmolLM2-1.7B",
+    "picked": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "key": {
+      "auroc": 0.882,
+      "ci95": [
+        0.849,
+        0.912
+      ],
+      "per_fold": [
+        0.854,
+        0.925,
+        0.885,
+        0.848,
+        0.899
+      ],
+      "tpr_at_5fpr": 0.55
+    },
+    "ridge_0.01": {
+      "auroc": 0.903,
+      "ci95": [
+        0.874,
+        0.931
+      ],
+      "per_fold": [
+        0.913,
+        0.926,
+        0.949,
+        0.825,
+        0.901
+      ],
+      "tpr_at_5fpr": 0.585
+    },
+    "vs_key_0.01": {
+      "delta": 0.0208,
+      "ci95": [
+        -0.0021,
+        0.0444
+      ],
+      "p": 0.07219,
+      "folds_won": 4,
+      "folds": 5,
+      "p_holm": 0.28876,
+      "verdict": "no significant difference"
+    },
+    "ridge_0.1": {
+      "auroc": 0.903,
+      "ci95": [
+        0.874,
+        0.931
+      ],
+      "per_fold": [
+        0.911,
+        0.927,
+        0.949,
+        0.828,
+        0.899
+      ],
+      "tpr_at_5fpr": 0.585
+    },
+    "vs_key_0.1": {
+      "delta": 0.0209,
+      "ci95": [
+        -0.0015,
+        0.0439
+      ],
+      "p": 0.06679,
+      "folds_won": 3,
+      "folds": 5,
+      "p_holm": 0.26716,
+      "verdict": "no significant difference"
+    },
+    "ridge_1": {
+      "auroc": 0.903,
+      "ci95": [
+        0.873,
+        0.931
+      ],
+      "per_fold": [
+        0.904,
+        0.925,
+        0.948,
+        0.838,
+        0.899
+      ],
+      "tpr_at_5fpr": 0.615
+    },
+    "vs_key_1": {
+      "delta": 0.0207,
+      "ci95": [
+        -0.0004,
+        0.0428
+      ],
+      "p": 0.05539,
+      "folds_won": 3,
+      "folds": 5,
+      "p_holm": 0.32514,
+      "verdict": "no significant difference"
+    }
+  },
+  {
+    "A": "Qwen/Qwen2.5-1.5B",
+    "B": "allenai/OLMo-2-0425-1B",
+    "picked": [
+      "1",
+      "0.01",
+      "1",
+      "0.1",
+      "0.01"
+    ],
+    "key": {
+      "auroc": 0.812,
+      "ci95": [
+        0.772,
+        0.85
+      ],
+      "per_fold": [
+        0.837,
+        0.827,
+        0.825,
+        0.791,
+        0.78
+      ],
+      "tpr_at_5fpr": 0.41
+    },
+    "ridge_0.01": {
+      "auroc": 0.847,
+      "ci95": [
+        0.809,
+        0.883
+      ],
+      "per_fold": [
+        0.865,
+        0.885,
+        0.754,
+        0.887,
+        0.846
+      ],
+      "tpr_at_5fpr": 0.44
+    },
+    "vs_key_0.01": {
+      "delta": 0.0354,
+      "ci95": [
+        0.0042,
+        0.0676
+      ],
+      "p": 0.0274,
+      "folds_won": 4,
+      "folds": 5,
+      "p_holm": 0.137,
+      "verdict": "no significant difference"
+    },
+    "ridge_0.1": {
+      "auroc": 0.847,
+      "ci95": [
+        0.807,
+        0.883
+      ],
+      "per_fold": [
+        0.868,
+        0.886,
+        0.754,
+        0.881,
+        0.843
+      ],
+      "tpr_at_5fpr": 0.435
+    },
+    "vs_key_0.1": {
+      "delta": 0.0345,
+      "ci95": [
+        0.0034,
+        0.0661
+      ],
+      "p": 0.0308,
+      "folds_won": 4,
+      "folds": 5,
+      "p_holm": 0.1548,
+      "verdict": "no significant difference"
+    },
+    "ridge_1": {
+      "auroc": 0.841,
+      "ci95": [
+        0.802,
+        0.877
+      ],
+      "per_fold": [
+        0.88,
+        0.888,
+        0.781,
+        0.838,
+        0.816
+      ],
+      "tpr_at_5fpr": 0.455
+    },
+    "vs_key_1": {
+      "delta": 0.0286,
+      "ci95": [
+        -0.0004,
+        0.0579
+      ],
+      "p": 0.05419,
+      "folds_won": 4,
+      "folds": 5,
+      "p_holm": 0.32514,
+      "verdict": "no significant difference"
+    }
+  },
+  {
+    "A": "HuggingFaceTB/SmolLM2-1.7B",
+    "B": "Qwen/Qwen2.5-1.5B",
+    "picked": [
+      "1",
+      "0.01",
+      "1",
+      "1",
+      "1"
+    ],
+    "key": {
+      "auroc": 0.895,
+      "ci95": [
+        0.865,
+        0.923
+      ],
+      "per_fold": [
+        0.895,
+        0.927,
+        0.94,
+        0.86,
+        0.854
+      ],
+      "tpr_at_5fpr": 0.605
+    },
+    "ridge_0.01": {
+      "auroc": 0.904,
+      "ci95": [
+        0.873,
+        0.93
+      ],
+      "per_fold": [
+        0.929,
+        0.915,
+        0.931,
+        0.874,
+        0.87
+      ],
+      "tpr_at_5fpr": 0.62
+    },
+    "vs_key_0.01": {
+      "delta": 0.0085,
+      "ci95": [
+        -0.016,
+        0.0328
+      ],
+      "p": 0.50135,
+      "folds_won": 3,
+      "folds": 5,
+      "p_holm": 1.0,
+      "verdict": "no significant difference"
+    },
+    "ridge_0.1": {
+      "auroc": 0.905,
+      "ci95": [
+        0.875,
+        0.931
+      ],
+      "per_fold": [
+        0.932,
+        0.919,
+        0.936,
+        0.874,
+        0.863
+      ],
+      "tpr_at_5fpr": 0.63
+    },
+    "vs_key_0.1": {
+      "delta": 0.0096,
+      "ci95": [
+        -0.0135,
+        0.0325
+      ],
+      "p": 0.42056,
+      "folds_won": 3,
+      "folds": 5,
+      "p_holm": 0.84112,
+      "verdict": "no significant difference"
+    },
+    "ridge_1": {
+      "auroc": 0.905,
+      "ci95": [
+        0.875,
+        0.931
+      ],
+      "per_fold": [
+        0.927,
+        0.933,
+        0.939,
+        0.87,
+        0.857
+      ],
+      "tpr_at_5fpr": 0.63
+    },
+    "vs_key_1": {
+      "delta": 0.0099,
+      "ci95": [
+        -0.0083,
+        0.029
+      ],
+      "p": 0.29857,
+      "folds_won": 4,
+      "folds": 5,
+      "p_holm": 0.34797,
+      "verdict": "no significant difference"
+    }
+  },
+  {
+    "A": "HuggingFaceTB/SmolLM2-1.7B",
+    "B": "allenai/OLMo-2-0425-1B",
+    "picked": [
+      "1",
+      "0.01",
+      "1",
+      "1",
+      "0.1"
+    ],
+    "key": {
+      "auroc": 0.794,
+      "ci95": [
+        0.752,
+        0.835
+      ],
+      "per_fold": [
+        0.848,
+        0.857,
+        0.794,
+        0.708,
+        0.766
+      ],
+      "tpr_at_5fpr": 0.36
+    },
+    "ridge_0.01": {
+      "auroc": 0.821,
+      "ci95": [
+        0.78,
+        0.859
+      ],
+      "per_fold": [
+        0.877,
+        0.884,
+        0.796,
+        0.779,
+        0.767
+      ],
+      "tpr_at_5fpr": 0.4
+    },
+    "vs_key_0.01": {
+      "delta": 0.0262,
+      "ci95": [
+        -0.0074,
+        0.0607
+      ],
+      "p": 0.13679,
+      "folds_won": 5,
+      "folds": 5,
+      "p_holm": 0.41037,
+      "verdict": "no significant difference"
+    },
+    "ridge_0.1": {
+      "auroc": 0.821,
+      "ci95": [
+        0.779,
+        0.858
+      ],
+      "per_fold": [
+        0.879,
+        0.885,
+        0.802,
+        0.773,
+        0.763
+      ],
+      "tpr_at_5fpr": 0.395
+    },
+    "vs_key_0.1": {
+      "delta": 0.0262,
+      "ci95": [
+        -0.006,
+        0.0592
+      ],
+      "p": 0.11779,
+      "folds_won": 4,
+      "folds": 5,
+      "p_holm": 0.35337,
+      "verdict": "no significant difference"
+    },
+    "ridge_1": {
+      "auroc": 0.819,
+      "ci95": [
+        0.778,
+        0.857
+      ],
+      "per_fold": [
+        0.884,
+        0.885,
+        0.808,
+        0.76,
+        0.759
+      ],
+      "tpr_at_5fpr": 0.415
+    },
+    "vs_key_1": {
+      "delta": 0.0249,
+      "ci95": [
+        -0.0031,
+        0.0534
+      ],
+      "p": 0.08279,
+      "folds_won": 4,
+      "folds": 5,
+      "p_holm": 0.33116,
+      "verdict": "no significant difference"
+    }
+  },
+  {
+    "A": "allenai/OLMo-2-0425-1B",
+    "B": "Qwen/Qwen2.5-1.5B",
+    "picked": [
+      "1",
+      "0.1",
+      "1",
+      "1",
+      "1"
+    ],
+    "key": {
+      "auroc": 0.858,
+      "ci95": [
+        0.821,
+        0.891
+      ],
+      "per_fold": [
+        0.876,
+        0.931,
+        0.866,
+        0.799,
+        0.816
+      ],
+      "tpr_at_5fpr": 0.455
+    },
+    "ridge_0.01": {
+      "auroc": 0.863,
+      "ci95": [
+        0.827,
+        0.895
+      ],
+      "per_fold": [
+        0.918,
+        0.867,
+        0.908,
+        0.816,
+        0.804
+      ],
+      "tpr_at_5fpr": 0.51
+    },
+    "vs_key_0.01": {
+      "delta": 0.0049,
+      "ci95": [
+        -0.024,
+        0.0337
+      ],
+      "p": 0.73513,
+      "folds_won": 3,
+      "folds": 5,
+      "p_holm": 1.0,
+      "verdict": "no significant difference"
+    },
+    "ridge_0.1": {
+      "auroc": 0.868,
+      "ci95": [
+        0.833,
+        0.899
+      ],
+      "per_fold": [
+        0.918,
+        0.872,
+        0.917,
+        0.824,
+        0.808
+      ],
+      "tpr_at_5fpr": 0.525
+    },
+    "vs_key_0.1": {
+      "delta": 0.0103,
+      "ci95": [
+        -0.0174,
+        0.038
+      ],
+      "p": 0.46315,
+      "folds_won": 3,
+      "folds": 5,
+      "p_holm": 0.84112,
+      "verdict": "no significant difference"
+    },
+    "ridge_1": {
+      "auroc": 0.876,
+      "ci95": [
+        0.842,
+        0.907
+      ],
+      "per_fold": [
+        0.909,
+        0.894,
+        0.932,
+        0.826,
+        0.821
+      ],
+      "tpr_at_5fpr": 0.515
+    },
+    "vs_key_1": {
+      "delta": 0.0188,
+      "ci95": [
+        -0.0048,
+        0.0428
+      ],
+      "p": 0.11599,
+      "folds_won": 4,
+      "folds": 5,
+      "p_holm": 0.34797,
+      "verdict": "no significant difference"
+    }
+  },
+  {
+    "A": "allenai/OLMo-2-0425-1B",
+    "B": "HuggingFaceTB/SmolLM2-1.7B",
+    "picked": [
+      "0.1",
+      "1",
+      "1",
+      "1",
+      "0.1"
+    ],
+    "key": {
+      "auroc": 0.885,
+      "ci95": [
+        0.853,
+        0.914
+      ],
+      "per_fold": [
+        0.836,
+        0.948,
+        0.831,
+        0.934,
+        0.877
+      ],
+      "tpr_at_5fpr": 0.495
+    },
+    "ridge_0.01": {
+      "auroc": 0.849,
+      "ci95": [
+        0.814,
+        0.884
+      ],
+      "per_fold": [
+        0.821,
+        0.939,
+        0.757,
+        0.9,
+        0.828
+      ],
+      "tpr_at_5fpr": 0.49
+    },
+    "vs_key_0.01": {
+      "delta": -0.0362,
+      "ci95": [
+        -0.0671,
+        -0.006
+      ],
+      "p": 0.0212,
+      "folds_won": 0,
+      "folds": 5,
+      "p_holm": 0.1272,
+      "verdict": "no significant difference"
+    },
+    "ridge_0.1": {
+      "auroc": 0.851,
+      "ci95": [
+        0.816,
+        0.886
+      ],
+      "per_fold": [
+        0.824,
+        0.941,
+        0.76,
+        0.901,
+        0.83
+      ],
+      "tpr_at_5fpr": 0.485
+    },
+    "vs_key_0.1": {
+      "delta": -0.034,
+      "ci95": [
+        -0.0642,
+        -0.0045
+      ],
+      "p": 0.0258,
+      "folds_won": 0,
+      "folds": 5,
+      "p_holm": 0.1548,
+      "verdict": "no significant difference"
+    },
+    "ridge_1": {
+      "auroc": 0.866,
+      "ci95": [
+        0.831,
+        0.897
+      ],
+      "per_fold": [
+        0.84,
+        0.951,
+        0.788,
+        0.907,
+        0.843
+      ],
+      "tpr_at_5fpr": 0.525
+    },
+    "vs_key_1": {
+      "delta": -0.0195,
+      "ci95": [
+        -0.0468,
+        0.0077
+      ],
+      "p": 0.16278,
+      "folds_won": 2,
+      "folds": 5,
+      "p_holm": 0.34797,
+      "verdict": "no significant difference"
+    }
+  }
+]

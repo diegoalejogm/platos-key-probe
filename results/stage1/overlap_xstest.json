@@ -1,0 +1,371 @@
+{
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "pairs": [
+    {
+      "A": "Qwen/Qwen2.5-1.5B",
+      "B": "HuggingFaceTB/SmolLM2-1.7B",
+      "full_size_same_fit": {
+        "key": 0.943,
+        "ridge": 0.956
+      },
+      "key": {
+        "0": 0.894,
+        "0.5": 0.914,
+        "1": 0.94
+      },
+      "key_rises_in_order": [
+        true,
+        true,
+        true
+      ],
+      "key_overlap": {
+        "delta_per_seed": [
+          0.0505,
+          0.0392,
+          0.0469
+        ],
+        "folds_won_per_seed": [
+          5,
+          5,
+          4
+        ],
+        "verdict": "higher with overlap"
+      },
+      "ridge": {
+        "0": 0.912,
+        "0.5": 0.934,
+        "1": 0.96
+      },
+      "ridge_rises_in_order": [
+        true,
+        true,
+        true
+      ],
+      "ridge_overlap": {
+        "delta_per_seed": [
+          0.0616,
+          0.0467,
+          0.0369
+        ],
+        "folds_won_per_seed": [
+          5,
+          5,
+          5
+        ],
+        "verdict": "higher with overlap"
+      }
+    },
+    {
+      "A": "Qwen/Qwen2.5-1.5B",
+      "B": "allenai/OLMo-2-0425-1B",
+      "full_size_same_fit": {
+        "key": 0.837,
+        "ridge": 0.891
+      },
+      "key": {
+        "0": 0.794,
+        "0.5": 0.791,
+        "1": 0.827
+      },
+      "key_rises_in_order": [
+        true,
+        true,
+        false
+      ],
+      "key_overlap": {
+        "delta_per_seed": [
+          0.0521,
+          0.0096,
+          0.0385
+        ],
+        "folds_won_per_seed": [
+          5,
+          3,
+          4
+        ],
+        "verdict": "not consistent across seeds"
+      },
+      "ridge": {
+        "0": 0.845,
+        "0.5": 0.853,
+        "1": 0.879
+      },
+      "ridge_rises_in_order": [
+        true,
+        false,
+        true
+      ],
+      "ridge_overlap": {
+        "delta_per_seed": [
+          0.0474,
+          0.0109,
+          0.0437
+        ],
+        "folds_won_per_seed": [
+          5,
+          3,
+          4
+        ],
+        "verdict": "not consistent across seeds"
+      }
+    },
+    {
+      "A": "HuggingFaceTB/SmolLM2-1.7B",
+      "B": "Qwen/Qwen2.5-1.5B",
+      "full_size_same_fit": {
+        "key": 0.904,
+        "ridge": 0.945
+      },
+      "key": {
+        "0": 0.876,
+        "0.5": 0.882,
+        "1": 0.896
+      },
+      "key_rises_in_order": [
+        false,
+        false,
+        true
+      ],
+      "key_overlap": {
+        "delta_per_seed": [
+          0.0178,
+          0.0132,
+          0.0289
+        ],
+        "folds_won_per_seed": [
+          4,
+          4,
+          5
+        ],
+        "verdict": "not consistent across seeds"
+      },
+      "ridge": {
+        "0": 0.892,
+        "0.5": 0.901,
+        "1": 0.933
+      },
+      "ridge_rises_in_order": [
+        false,
+        true,
+        true
+      ],
+      "ridge_overlap": {
+        "delta_per_seed": [
+          0.0277,
+          0.036,
+          0.0598
+        ],
+        "folds_won_per_seed": [
+          4,
+          5,
+          5
+        ],
+        "verdict": "higher with overlap"
+      }
+    },
+    {
+      "A": "HuggingFaceTB/SmolLM2-1.7B",
+      "B": "allenai/OLMo-2-0425-1B",
+      "full_size_same_fit": {
+        "key": 0.857,
+        "ridge": 0.889
+      },
+      "key": {
+        "0": 0.81,
+        "0.5": 0.821,
+        "1": 0.842
+      },
+      "key_rises_in_order": [
+        true,
+        true,
+        true
+      ],
+      "key_overlap": {
+        "delta_per_seed": [
+          0.0224,
+          0.0435,
+          0.0313
+        ],
+        "folds_won_per_seed": [
+          4,
+          5,
+          5
+        ],
+        "verdict": "not consistent across seeds"
+      },
+      "ridge": {
+        "0": 0.828,
+        "0.5": 0.837,
+        "1": 0.875
+      },
+      "ridge_rises_in_order": [
+        true,
+        true,
+        true
+      ],
+      "ridge_overlap": {
+        "delta_per_seed": [
+          0.0484,
+          0.0489,
+          0.0459
+        ],
+        "folds_won_per_seed": [
+          5,
+          5,
+          5
+        ],
+        "verdict": "higher with overlap"
+      }
+    },
+    {
+      "A": "allenai/OLMo-2-0425-1B",
+      "B": "Qwen/Qwen2.5-1.5B",
+      "full_size_same_fit": {
+        "key": 0.904,
+        "ridge": 0.931
+      },
+      "key": {
+        "0": 0.84,
+        "0.5": 0.872,
+        "1": 0.893
+      },
+      "key_rises_in_order": [
+        true,
+        true,
+        true
+      ],
+      "key_overlap": {
+        "delta_per_seed": [
+          0.0573,
+          0.0585,
+          0.044
+        ],
+        "folds_won_per_seed": [
+          5,
+          5,
+          5
+        ],
+        "verdict": "higher with overlap"
+      },
+      "ridge": {
+        "0": 0.848,
+        "0.5": 0.892,
+        "1": 0.919
+      },
+      "ridge_rises_in_order": [
+        true,
+        true,
+        true
+      ],
+      "ridge_overlap": {
+        "delta_per_seed": [
+          0.0961,
+          0.0572,
+          0.0604
+        ],
+        "folds_won_per_seed": [
+          5,
+          5,
+          5
+        ],
+        "verdict": "higher with overlap"
+      }
+    },
+    {
+      "A": "allenai/OLMo-2-0425-1B",
+      "B": "HuggingFaceTB/SmolLM2-1.7B",
+      "full_size_same_fit": {
+        "key": 0.936,
+        "ridge": 0.953
+      },
+      "key": {
+        "0": 0.867,
+        "0.5": 0.898,
+        "1": 0.926
+      },
+      "key_rises_in_order": [
+        true,
+        true,
+        true
+      ],
+      "key_overlap": {
+        "delta_per_seed": [
+          0.06,
+          0.0496,
+          0.0695
+        ],
+        "folds_won_per_seed": [
+          5,
+          5,
+          5
+        ],
+        "verdict": "higher with overlap"
+      },
+      "ridge": {
+        "0": 0.862,
+        "0.5": 0.909,
+        "1": 0.952
+      },
+      "ridge_rises_in_order": [
+        true,
+        true,
+        true
+      ],
+      "ridge_overlap": {
+        "delta_per_seed": [
+          0.0929,
+          0.077,
+          0.1014
+        ],
+        "folds_won_per_seed": [
+          5,
+          5,
+          5
+        ],
+        "verdict": "higher with overlap"
+      }
+    }
+  ],
+  "summary": {
+    "key": {
+      "mean": {
+        "0": 0.847,
+        "0.5": 0.863,
+        "1": 0.887
+      },
+      "full_size_same_fit": 0.897,
+      "higher_with_overlap_all_seeds": 6,
+      "rises_in_order": [
+        5,
+        5,
+        5
+      ],
+      "verdicts": {
+        "higher with overlap": 3,
+        "not consistent across seeds": 3
+      }
+    },
+    "ridge": {
+      "mean": {
+        "0": 0.865,
+        "0.5": 0.888,
+        "1": 0.92
+      },
+      "full_size_same_fit": 0.928,
+      "higher_with_overlap_all_seeds": 6,
+      "rises_in_order": [
+        5,
+        5,
+        6
+      ],
+      "verdicts": {
+        "higher with overlap": 5,
+        "not consistent across seeds": 1
+      }
+    }
+  }
+}

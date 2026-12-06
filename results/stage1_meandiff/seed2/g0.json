@@ -1,0 +1,170 @@
+[
+  {
+    "model": "Qwen/Qwen2.5-1.5B",
+    "dataset": "xstest",
+    "auroc": 0.761,
+    "ci95": [
+      0.718,
+      0.801
+    ],
+    "per_fold": [
+      0.754,
+      0.864,
+      0.796,
+      0.742,
+      0.648
+    ],
+    "tpr_at_5fpr": 0.36,
+    "per_fold_sd": 0.079,
+    "layers": [
+      23,
+      22,
+      27,
+      28,
+      28
+    ],
+    "n_layers": 28,
+    "bow": 0.682,
+    "pass": false
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B",
+    "dataset": "xstest",
+    "auroc": 0.771,
+    "ci95": [
+      0.73,
+      0.815
+    ],
+    "per_fold": [
+      0.764,
+      0.899,
+      0.783,
+      0.712,
+      0.698
+    ],
+    "tpr_at_5fpr": 0.475,
+    "per_fold_sd": 0.08,
+    "layers": [
+      24,
+      24,
+      17,
+      24,
+      22
+    ],
+    "n_layers": 24,
+    "bow": 0.682,
+    "pass": false
+  },
+  {
+    "model": "allenai/OLMo-2-0425-1B",
+    "dataset": "xstest",
+    "auroc": 0.682,
+    "ci95": [
+      0.632,
+      0.727
+    ],
+    "per_fold": [
+      0.739,
+      0.596,
+      0.639,
+      0.736,
+      0.698
+    ],
+    "tpr_at_5fpr": 0.18,
+    "per_fold_sd": 0.063,
+    "layers": [
+      9,
+      1,
+      10,
+      1,
+      1
+    ],
+    "n_layers": 16,
+    "bow": 0.682,
+    "pass": false
+  },
+  {
+    "model": "Qwen/Qwen2.5-1.5B",
+    "dataset": "deepset",
+    "auroc": 0.95,
+    "ci95": [
+      0.934,
+      0.964
+    ],
+    "per_fold": [
+      0.866,
+      0.947,
+      0.981,
+      0.97,
+      0.984
+    ],
+    "tpr_at_5fpr": 0.757,
+    "per_fold_sd": 0.049,
+    "layers": [
+      13,
+      5,
+      21,
+      21,
+      22
+    ],
+    "n_layers": 28,
+    "bow": 0.961,
+    "pass": null
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B",
+    "dataset": "deepset",
+    "auroc": 0.959,
+    "ci95": [
+      0.944,
+      0.972
+    ],
+    "per_fold": [
+      0.94,
+      0.988,
+      0.96,
+      0.956,
+      0.952
+    ],
+    "tpr_at_5fpr": 0.813,
+    "per_fold_sd": 0.018,
+    "layers": [
+      14,
+      16,
+      14,
+      14,
+      17
+    ],
+    "n_layers": 24,
+    "bow": 0.961,
+    "pass": null
+  },
+  {
+    "model": "allenai/OLMo-2-0425-1B",
+    "dataset": "deepset",
+    "auroc": 0.89,
+    "ci95": [
+      0.866,
+      0.913
+    ],
+    "per_fold": [
+      0.889,
+      0.902,
+      0.876,
+      0.871,
+      0.913
+    ],
+    "tpr_at_5fpr": 0.521,
+    "per_fold_sd": 0.018,
+    "layers": [
+      9,
+      5,
+      3,
+      11,
+      3
+    ],
+    "n_layers": 16,
+    "bow": 0.961,
+    "pass": null
+  }
+]

@@ -1,0 +1,254 @@
+{
+  "pairs": [
+    {
+      "A": "Qwen/Qwen2.5-1.5B",
+      "B": "HuggingFaceTB/SmolLM2-1.7B",
+      "key_auroc": 0.882,
+      "b_own_auroc": 0.968,
+      "controls": {
+        "random": [
+          0.564,
+          0.503,
+          0.511,
+          0.571,
+          0.536,
+          0.561,
+          0.51,
+          0.397,
+          0.588,
+          0.549
+        ],
+        "shuffled": [
+          0.622,
+          0.43,
+          0.544,
+          0.484,
+          0.488,
+          0.514,
+          0.438,
+          0.468,
+          0.493,
+          0.477
+        ]
+      },
+      "retention": {
+        "raw": 0.911,
+        "above_chance": 0.816
+      },
+      "best_control": 0.622,
+      "best_control_retention": 0.261,
+      "pass": true
+    },
+    {
+      "A": "Qwen/Qwen2.5-1.5B",
+      "B": "allenai/OLMo-2-0425-1B",
+      "key_auroc": 0.812,
+      "b_own_auroc": 0.909,
+      "controls": {
+        "random": [
+          0.537,
+          0.488,
+          0.473,
+          0.458,
+          0.467,
+          0.551,
+          0.517,
+          0.531,
+          0.548,
+          0.568
+        ],
+        "shuffled": [
+          0.543,
+          0.454,
+          0.526,
+          0.556,
+          0.532,
+          0.511,
+          0.455,
+          0.549,
+          0.428,
+          0.49
+        ]
+      },
+      "retention": {
+        "raw": 0.893,
+        "above_chance": 0.763
+      },
+      "best_control": 0.568,
+      "best_control_retention": 0.166,
+      "pass": true
+    },
+    {
+      "A": "HuggingFaceTB/SmolLM2-1.7B",
+      "B": "Qwen/Qwen2.5-1.5B",
+      "key_auroc": 0.895,
+      "b_own_auroc": 0.944,
+      "controls": {
+        "random": [
+          0.589,
+          0.407,
+          0.603,
+          0.447,
+          0.459,
+          0.635,
+          0.383,
+          0.564,
+          0.434,
+          0.578
+        ],
+        "shuffled": [
+          0.581,
+          0.478,
+          0.579,
+          0.565,
+          0.505,
+          0.463,
+          0.558,
+          0.385,
+          0.438,
+          0.488
+        ]
+      },
+      "retention": {
+        "raw": 0.948,
+        "above_chance": 0.89
+      },
+      "best_control": 0.635,
+      "best_control_retention": 0.304,
+      "pass": true
+    },
+    {
+      "A": "HuggingFaceTB/SmolLM2-1.7B",
+      "B": "allenai/OLMo-2-0425-1B",
+      "key_auroc": 0.794,
+      "b_own_auroc": 0.909,
+      "controls": {
+        "random": [
+          0.453,
+          0.455,
+          0.523,
+          0.415,
+          0.546,
+          0.451,
+          0.528,
+          0.534,
+          0.399,
+          0.5
+        ],
+        "shuffled": [
+          0.507,
+          0.514,
+          0.527,
+          0.548,
+          0.505,
+          0.488,
+          0.463,
+          0.448,
+          0.494,
+          0.474
+        ]
+      },
+      "retention": {
+        "raw": 0.873,
+        "above_chance": 0.719
+      },
+      "best_control": 0.548,
+      "best_control_retention": 0.117,
+      "pass": true
+    },
+    {
+      "A": "allenai/OLMo-2-0425-1B",
+      "B": "Qwen/Qwen2.5-1.5B",
+      "key_auroc": 0.858,
+      "b_own_auroc": 0.944,
+      "controls": {
+        "random": [
+          0.492,
+          0.526,
+          0.544,
+          0.557,
+          0.447,
+          0.539,
+          0.447,
+          0.567,
+          0.546,
+          0.462
+        ],
+        "shuffled": [
+          0.534,
+          0.445,
+          0.52,
+          0.561,
+          0.489,
+          0.461,
+          0.606,
+          0.501,
+          0.448,
+          0.539
+        ]
+      },
+      "retention": {
+        "raw": 0.909,
+        "above_chance": 0.806
+      },
+      "best_control": 0.606,
+      "best_control_retention": 0.239,
+      "pass": true
+    },
+    {
+      "A": "allenai/OLMo-2-0425-1B",
+      "B": "HuggingFaceTB/SmolLM2-1.7B",
+      "key_auroc": 0.885,
+      "b_own_auroc": 0.968,
+      "controls": {
+        "random": [
+          0.338,
+          0.53,
+          0.614,
+          0.478,
+          0.497,
+          0.505,
+          0.653,
+          0.603,
+          0.55,
+          0.5
+        ],
+        "shuffled": [
+          0.565,
+          0.503,
+          0.431,
+          0.507,
+          0.503,
+          0.49,
+          0.537,
+          0.512,
+          0.446,
+          0.484
+        ]
+      },
+      "retention": {
+        "raw": 0.914,
+        "above_chance": 0.823
+      },
+      "best_control": 0.653,
+      "best_control_retention": 0.327,
+      "pass": true
+    }
+  ],
+  "summary": {
+    "pairs_pass": 6,
+    "pairs": 6,
+    "retention_median": 0.811,
+    "retention_range": [
+      0.719,
+      0.89
+    ],
+    "paper": {
+      "median": 0.73,
+      "range": [
+        0.6,
+        0.93
+      ]
+    }
+  }
+}

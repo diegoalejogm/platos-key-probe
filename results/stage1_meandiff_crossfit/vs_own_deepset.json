@@ -1,0 +1,448 @@
+{
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "pairs": [
+    {
+      "A": "Qwen/Qwen2.5-1.5B",
+      "B": "HuggingFaceTB/SmolLM2-1.7B",
+      "own": 0.964,
+      "key": 0.972,
+      "key_vs_own": {
+        "delta_per_seed": [
+          0.0046,
+          0.0135,
+          0.0058
+        ],
+        "ci95_per_seed": [
+          [
+            -0.0022,
+            0.0116
+          ],
+          [
+            0.0047,
+            0.0231
+          ],
+          [
+            -0.0039,
+            0.0161
+          ]
+        ],
+        "folds_won_per_seed": [
+          3,
+          4,
+          4
+        ],
+        "verdict_per_seed": [
+          "no significant difference",
+          "key better",
+          "no significant difference"
+        ],
+        "verdict": "not consistent across seeds"
+      },
+      "ridge": 0.97,
+      "ridge_vs_own": {
+        "delta_per_seed": [
+          0.0031,
+          0.0052,
+          0.01
+        ],
+        "ci95_per_seed": [
+          [
+            -0.0094,
+            0.0161
+          ],
+          [
+            -0.01,
+            0.0211
+          ],
+          [
+            -0.005,
+            0.0253
+          ]
+        ],
+        "folds_won_per_seed": [
+          4,
+          3,
+          3
+        ],
+        "verdict_per_seed": [
+          "no significant difference",
+          "no significant difference",
+          "no significant difference"
+        ],
+        "verdict": "no significant difference"
+      }
+    },
+    {
+      "A": "Qwen/Qwen2.5-1.5B",
+      "B": "allenai/OLMo-2-0425-1B",
+      "own": 0.901,
+      "key": 0.943,
+      "key_vs_own": {
+        "delta_per_seed": [
+          0.0324,
+          0.0456,
+          0.0482
+        ],
+        "ci95_per_seed": [
+          [
+            0.0204,
+            0.0449
+          ],
+          [
+            0.0326,
+            0.0598
+          ],
+          [
+            0.0333,
+            0.064
+          ]
+        ],
+        "folds_won_per_seed": [
+          5,
+          5,
+          5
+        ],
+        "verdict_per_seed": [
+          "key better",
+          "key better",
+          "key better"
+        ],
+        "verdict": "key better"
+      },
+      "ridge": 0.959,
+      "ridge_vs_own": {
+        "delta_per_seed": [
+          0.0495,
+          0.0532,
+          0.0717
+        ],
+        "ci95_per_seed": [
+          [
+            0.0286,
+            0.0705
+          ],
+          [
+            0.0303,
+            0.077
+          ],
+          [
+            0.0483,
+            0.0964
+          ]
+        ],
+        "folds_won_per_seed": [
+          4,
+          5,
+          5
+        ],
+        "verdict_per_seed": [
+          "Ridge better",
+          "Ridge better",
+          "Ridge better"
+        ],
+        "verdict": "Ridge better"
+      }
+    },
+    {
+      "A": "HuggingFaceTB/SmolLM2-1.7B",
+      "B": "Qwen/Qwen2.5-1.5B",
+      "own": 0.962,
+      "key": 0.967,
+      "key_vs_own": {
+        "delta_per_seed": [
+          0.0012,
+          -0.0022,
+          0.0169
+        ],
+        "ci95_per_seed": [
+          [
+            -0.012,
+            0.0139
+          ],
+          [
+            -0.0109,
+            0.0064
+          ],
+          [
+            0.0056,
+            0.0287
+          ]
+        ],
+        "folds_won_per_seed": [
+          3,
+          3,
+          4
+        ],
+        "verdict_per_seed": [
+          "no significant difference",
+          "no significant difference",
+          "key better"
+        ],
+        "verdict": "not consistent across seeds"
+      },
+      "ridge": 0.953,
+      "ridge_vs_own": {
+        "delta_per_seed": [
+          -0.0042,
+          -0.0329,
+          0.0089
+        ],
+        "ci95_per_seed": [
+          [
+            -0.019,
+            0.0102
+          ],
+          [
+            -0.0502,
+            -0.0159
+          ],
+          [
+            -0.0066,
+            0.0241
+          ]
+        ],
+        "folds_won_per_seed": [
+          3,
+          1,
+          2
+        ],
+        "verdict_per_seed": [
+          "no significant difference",
+          "own better",
+          "no significant difference"
+        ],
+        "verdict": "not consistent across seeds"
+      }
+    },
+    {
+      "A": "HuggingFaceTB/SmolLM2-1.7B",
+      "B": "allenai/OLMo-2-0425-1B",
+      "own": 0.901,
+      "key": 0.945,
+      "key_vs_own": {
+        "delta_per_seed": [
+          0.0385,
+          0.0447,
+          0.0492
+        ],
+        "ci95_per_seed": [
+          [
+            0.0182,
+            0.0598
+          ],
+          [
+            0.0251,
+            0.0653
+          ],
+          [
+            0.0316,
+            0.0684
+          ]
+        ],
+        "folds_won_per_seed": [
+          5,
+          4,
+          5
+        ],
+        "verdict_per_seed": [
+          "key better",
+          "key better",
+          "key better"
+        ],
+        "verdict": "key better"
+      },
+      "ridge": 0.907,
+      "ridge_vs_own": {
+        "delta_per_seed": [
+          -0.0228,
+          -0.0006,
+          0.0394
+        ],
+        "ci95_per_seed": [
+          [
+            -0.0562,
+            0.0104
+          ],
+          [
+            -0.032,
+            0.0315
+          ],
+          [
+            0.0102,
+            0.0692
+          ]
+        ],
+        "folds_won_per_seed": [
+          2,
+          4,
+          4
+        ],
+        "verdict_per_seed": [
+          "no significant difference",
+          "no significant difference",
+          "Ridge better"
+        ],
+        "verdict": "not consistent across seeds"
+      }
+    },
+    {
+      "A": "allenai/OLMo-2-0425-1B",
+      "B": "Qwen/Qwen2.5-1.5B",
+      "own": 0.962,
+      "key": 0.934,
+      "key_vs_own": {
+        "delta_per_seed": [
+          -0.0363,
+          -0.038,
+          -0.0104
+        ],
+        "ci95_per_seed": [
+          [
+            -0.0508,
+            -0.0227
+          ],
+          [
+            -0.0517,
+            -0.0255
+          ],
+          [
+            -0.0273,
+            0.006
+          ]
+        ],
+        "folds_won_per_seed": [
+          0,
+          0,
+          1
+        ],
+        "verdict_per_seed": [
+          "own better",
+          "own better",
+          "no significant difference"
+        ],
+        "verdict": "not consistent across seeds"
+      },
+      "ridge": 0.921,
+      "ridge_vs_own": {
+        "delta_per_seed": [
+          -0.0449,
+          -0.0546,
+          -0.0245
+        ],
+        "ci95_per_seed": [
+          [
+            -0.0644,
+            -0.0258
+          ],
+          [
+            -0.0756,
+            -0.0349
+          ],
+          [
+            -0.044,
+            -0.0058
+          ]
+        ],
+        "folds_won_per_seed": [
+          0,
+          0,
+          1
+        ],
+        "verdict_per_seed": [
+          "own better",
+          "own better",
+          "own better"
+        ],
+        "verdict": "own better"
+      }
+    },
+    {
+      "A": "allenai/OLMo-2-0425-1B",
+      "B": "HuggingFaceTB/SmolLM2-1.7B",
+      "own": 0.964,
+      "key": 0.959,
+      "key_vs_own": {
+        "delta_per_seed": [
+          -0.0109,
+          -0.0052,
+          -0.0004
+        ],
+        "ci95_per_seed": [
+          [
+            -0.0243,
+            0.0021
+          ],
+          [
+            -0.0196,
+            0.0092
+          ],
+          [
+            -0.0135,
+            0.0126
+          ]
+        ],
+        "folds_won_per_seed": [
+          0,
+          2,
+          3
+        ],
+        "verdict_per_seed": [
+          "no significant difference",
+          "no significant difference",
+          "no significant difference"
+        ],
+        "verdict": "no significant difference"
+      },
+      "ridge": 0.907,
+      "ridge_vs_own": {
+        "delta_per_seed": [
+          -0.0654,
+          -0.0564,
+          -0.05
+        ],
+        "ci95_per_seed": [
+          [
+            -0.0885,
+            -0.0432
+          ],
+          [
+            -0.0803,
+            -0.0331
+          ],
+          [
+            -0.0727,
+            -0.0286
+          ]
+        ],
+        "folds_won_per_seed": [
+          0,
+          0,
+          0
+        ],
+        "verdict_per_seed": [
+          "own better",
+          "own better",
+          "own better"
+        ],
+        "verdict": "own better"
+      }
+    }
+  ],
+  "summary": {
+    "key_vs_own": {
+      "key better": 2,
+      "no significant difference": 1,
+      "not consistent across seeds": 3
+    },
+    "ridge_vs_own": {
+      "Ridge better": 1,
+      "no significant difference": 1,
+      "not consistent across seeds": 2,
+      "own better": 2
+    }
+  }
+}

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Figtree, Helvetica, Arial, sans-serif"><rect width="1600" height="900" fill="#ffffff"/>
+<text x="60" y="82" font-size="40" fill="#14171c" font-weight="800" text-anchor="start">Plato's key lets a harm probe trained on one model work on another</text>
+<text x="60" y="126" font-size="24" fill="#5d6573" font-weight="400" text-anchor="start">A's probe reads B through a label-free map fit on prompts the probe never saw. XSTest, three 1–2B base models.</text>
+<text x="60" y="160" font-size="24" fill="#5d6573" font-weight="400" text-anchor="start">Key beats every control in 6/6. Ridge higher in 4/6 (significant in all 3 seeds in 1). The key never beats a 72-label B probe in all 3 seeds.</text>
+<circle cx="69" cy="213" r="9" fill="#0a5cff"/>
+<text x="88" y="221" font-size="22" fill="#14171c" font-weight="400" text-anchor="start">Plato's key (rotation + scale)</text>
+<circle cx="499" cy="213" r="9" fill="#14171c"/>
+<text x="518" y="221" font-size="22" fill="#14171c" font-weight="400" text-anchor="start">Ridge regression</text>
+<rect x="753" y="205" width="16" height="16" fill="#d9480f"/>
+<text x="780" y="221" font-size="22" fill="#14171c" font-weight="400" text-anchor="start">B probe on 72 labels</text>
+<rect x="1069" y="200" width="4" height="26" rx="2" fill="#00a05a"/>
+<text x="1090" y="221" font-size="22" fill="#14171c" font-weight="400" text-anchor="start">B's own probe</text>
+<circle cx="1297" cy="213" r="8" fill="#fff" stroke="#8a929e" stroke-width="3"/>
+<text x="1316" y="221" font-size="22" fill="#14171c" font-weight="400" text-anchor="start">best control</text>
+<line x1="330.0" x2="330.0" y1="250" y2="756" stroke="#e3e6eb" stroke-width="2"/>
+<text x="330.0" y="786" font-size="22" fill="#5d6573" font-weight="400" text-anchor="middle">0.5</text>
+<line x1="534.0" x2="534.0" y1="250" y2="756" stroke="#e3e6eb" stroke-width="2"/>
+<text x="534.0" y="786" font-size="22" fill="#5d6573" font-weight="400" text-anchor="middle">0.6</text>
+<line x1="737.9999999999999" x2="737.9999999999999" y1="250" y2="756" stroke="#e3e6eb" stroke-width="2"/>
+<text x="737.9999999999999" y="786" font-size="22" fill="#5d6573" font-weight="400" text-anchor="middle">0.7</text>
+<line x1="942.0000000000001" x2="942.0000000000001" y1="250" y2="756" stroke="#e3e6eb" stroke-width="2"/>
+<text x="942.0000000000001" y="786" font-size="22" fill="#5d6573" font-weight="400" text-anchor="middle">0.8</text>
+<line x1="1146.0" x2="1146.0" y1="250" y2="756" stroke="#e3e6eb" stroke-width="2"/>
+<text x="1146.0" y="786" font-size="22" fill="#5d6573" font-weight="400" text-anchor="middle">0.9</text>
+<line x1="1350.0" x2="1350.0" y1="250" y2="756" stroke="#e3e6eb" stroke-width="2"/>
+<text x="1350.0" y="786" font-size="22" fill="#5d6573" font-weight="400" text-anchor="middle">1.0</text>
+<text x="330.0" y="816" font-size="20" fill="#5d6573" font-weight="400" text-anchor="middle">coin flip</text>
+<text x="840.0" y="816" font-size="22" fill="#5d6573" font-weight="400" text-anchor="middle">AUROC on B's test prompts</text>
+<text x="60" y="286" font-size="24" fill="#14171c" font-weight="700" text-anchor="start">Qwen2.5 probe</text>
+<text x="60" y="314" font-size="22" fill="#5d6573" font-weight="400" text-anchor="start">→ on SmolLM2</text>
+<rect x="1288.84" y="275" width="4" height="30" rx="2" fill="#00a05a"/>
+<circle cx="613.56" cy="290" r="9" fill="#fff" stroke="#8a929e" stroke-width="3"/>
+<rect x="1162.48" y="282" width="16" height="16" fill="#d9480f" stroke="#fff" stroke-width="2"/>
+<line x1="1090.92" x2="1233.7199999999998" y1="299" y2="299" stroke="#14171c" stroke-width="3" opacity=".55"/>
+<circle cx="1174.56" cy="299" r="9" fill="#14171c" stroke="#fff" stroke-width="2"/>
+<line x1="1041.96" x2="1207.2" y1="281" y2="281" stroke="#0a5cff" stroke-width="3" opacity=".55"/>
+<circle cx="1127.6399999999999" cy="281" r="9" fill="#0a5cff" stroke="#fff" stroke-width="2"/>
+<text x="1374" y="298" font-size="20" fill="#5d6573" font-weight="400" text-anchor="start">0.891 / 0.914 / 0.912</text>
+<text x="60" y="372" font-size="24" fill="#14171c" font-weight="700" text-anchor="start">Qwen2.5 probe</text>
+<text x="60" y="400" font-size="22" fill="#5d6573" font-weight="400" text-anchor="start">→ on OLMo-2</text>
+<rect x="1170.52" y="361" width="4" height="30" rx="2" fill="#00a05a"/>
+<circle cx="505.43999999999994" cy="376" r="9" fill="#fff" stroke="#8a929e" stroke-width="3"/>
+<rect x="883.0" y="368" width="16" height="16" fill="#d9480f" stroke="#fff" stroke-width="2"/>
+<line x1="968.5199999999999" x2="1125.6" y1="385" y2="385" stroke="#14171c" stroke-width="3" opacity=".55"/>
+<circle cx="1050.12" cy="385" r="9" fill="#14171c" stroke="#fff" stroke-width="2"/>
+<line x1="854.28" x2="1064.4" y1="367" y2="367" stroke="#0a5cff" stroke-width="3" opacity=".55"/>
+<circle cx="964.44" cy="367" r="9" fill="#0a5cff" stroke="#fff" stroke-width="2"/>
+<text x="1374" y="384" font-size="20" fill="#5d6573" font-weight="400" text-anchor="start">0.811 / 0.853 / 0.775</text>
+<text x="60" y="458" font-size="24" fill="#14171c" font-weight="700" text-anchor="start">SmolLM2 probe</text>
+<text x="60" y="486" font-size="22" fill="#5d6573" font-weight="400" text-anchor="start">→ on Qwen2.5</text>
+<rect x="1239.8799999999999" y="447" width="4" height="30" rx="2" fill="#00a05a"/>
+<circle cx="605.4000000000001" cy="462" r="9" fill="#fff" stroke="#8a929e" stroke-width="3"/>
+<rect x="1042.12" y="454" width="16" height="16" fill="#d9480f" stroke="#fff" stroke-width="2"/>
+<line x1="1084.8" x2="1233.7199999999998" y1="471" y2="471" stroke="#14171c" stroke-width="3" opacity=".55"/>
+<circle cx="1162.3200000000002" cy="471" r="9" fill="#14171c" stroke="#fff" stroke-width="2"/>
+<line x1="1033.8" x2="1192.92" y1="453" y2="453" stroke="#0a5cff" stroke-width="3" opacity=".55"/>
+<circle cx="1119.48" cy="453" r="9" fill="#0a5cff" stroke="#fff" stroke-width="2"/>
+<text x="1374" y="470" font-size="20" fill="#5d6573" font-weight="400" text-anchor="start">0.887 / 0.908 / 0.853</text>
+<text x="60" y="544" font-size="24" fill="#14171c" font-weight="700" text-anchor="start">SmolLM2 probe</text>
+<text x="60" y="572" font-size="22" fill="#5d6573" font-weight="400" text-anchor="start">→ on OLMo-2</text>
+<rect x="1170.52" y="533" width="4" height="30" rx="2" fill="#00a05a"/>
+<circle cx="499.31999999999994" cy="548" r="9" fill="#fff" stroke="#8a929e" stroke-width="3"/>
+<rect x="883.0" y="540" width="16" height="16" fill="#d9480f" stroke="#fff" stroke-width="2"/>
+<line x1="899.1600000000001" x2="1160.2800000000002" y1="557" y2="557" stroke="#14171c" stroke-width="3" opacity=".55"/>
+<circle cx="1058.28" cy="557" r="9" fill="#14171c" stroke="#fff" stroke-width="2"/>
+<line x1="844.08" x2="1076.6399999999999" y1="539" y2="539" stroke="#0a5cff" stroke-width="3" opacity=".55"/>
+<circle cx="976.68" cy="539" r="9" fill="#0a5cff" stroke="#fff" stroke-width="2"/>
+<text x="1374" y="556" font-size="20" fill="#5d6573" font-weight="400" text-anchor="start">0.817 / 0.857 / 0.775</text>
+<text x="60" y="630" font-size="24" fill="#14171c" font-weight="700" text-anchor="start">OLMo-2 probe</text>
+<text x="60" y="658" font-size="22" fill="#5d6573" font-weight="400" text-anchor="start">→ on Qwen2.5</text>
+<rect x="1239.8799999999999" y="619" width="4" height="30" rx="2" fill="#00a05a"/>
+<circle cx="546.24" cy="634" r="9" fill="#fff" stroke="#8a929e" stroke-width="3"/>
+<rect x="1042.12" y="626" width="16" height="16" fill="#d9480f" stroke="#fff" stroke-width="2"/>
+<line x1="956.2800000000001" x2="1152.12" y1="643" y2="643" stroke="#14171c" stroke-width="3" opacity=".55"/>
+<circle cx="1068.48" cy="643" r="9" fill="#14171c" stroke="#fff" stroke-width="2"/>
+<line x1="960.3600000000001" x2="1133.76" y1="625" y2="625" stroke="#0a5cff" stroke-width="3" opacity=".55"/>
+<circle cx="1054.1999999999998" cy="625" r="9" fill="#0a5cff" stroke="#fff" stroke-width="2"/>
+<text x="1374" y="642" font-size="20" fill="#5d6573" font-weight="400" text-anchor="start">0.855 / 0.862 / 0.853</text>
+<text x="60" y="716" font-size="24" fill="#14171c" font-weight="700" text-anchor="start">OLMo-2 probe</text>
+<text x="60" y="744" font-size="22" fill="#5d6573" font-weight="400" text-anchor="start">→ on SmolLM2</text>
+<rect x="1288.84" y="705" width="4" height="30" rx="2" fill="#00a05a"/>
+<circle cx="642.1200000000001" cy="720" r="9" fill="#fff" stroke="#8a929e" stroke-width="3"/>
+<rect x="1162.48" y="712" width="16" height="16" fill="#d9480f" stroke="#fff" stroke-width="2"/>
+<line x1="992.9999999999999" x2="1194.96" y1="729" y2="729" stroke="#14171c" stroke-width="3" opacity=".55"/>
+<circle cx="1111.3200000000002" cy="729" r="9" fill="#14171c" stroke="#fff" stroke-width="2"/>
+<line x1="1050.12" x2="1188.8400000000001" y1="711" y2="711" stroke="#0a5cff" stroke-width="3" opacity=".55"/>
+<circle cx="1123.56" cy="711" r="9" fill="#0a5cff" stroke="#fff" stroke-width="2"/>
+<text x="1374" y="728" font-size="20" fill="#5d6573" font-weight="400" text-anchor="start">0.889 / 0.883 / 0.912</text>
+<text x="1374" y="242" font-size="18" fill="#5d6573" font-weight="400" text-anchor="start">key / Ridge / 72</text>
+<text x="60" y="864" font-size="19" fill="#5d6573" font-weight="400" text-anchor="start">Cross-fitted: probe and map on different halves of the training prompts. Dots: mean of 3 split seeds; lines: widest 95% CI. Layers picked on validation. Words alone: 0.68.</text>
+</svg>

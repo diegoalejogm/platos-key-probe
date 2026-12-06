@@ -1,0 +1,361 @@
+{
+  "pairs": [
+    {
+      "A": "Qwen/Qwen2.5-1.5B",
+      "B": "HuggingFaceTB/SmolLM2-1.7B",
+      "key": 0.972,
+      "picked": [
+        [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "1",
+          "1",
+          "1",
+          "0.1"
+        ]
+      ],
+      "0.01": {
+        "ridge": 0.964,
+        "delta_per_seed": [
+          -0.008,
+          -0.0155,
+          -0.0005
+        ],
+        "verdict": "not consistent across seeds"
+      },
+      "0.1": {
+        "ridge": 0.966,
+        "delta_per_seed": [
+          -0.0063,
+          -0.0144,
+          0.0016
+        ],
+        "verdict": "no significant difference"
+      },
+      "1": {
+        "ridge": 0.97,
+        "delta_per_seed": [
+          -0.0016,
+          -0.0083,
+          0.0046
+        ],
+        "verdict": "no significant difference"
+      }
+    },
+    {
+      "A": "Qwen/Qwen2.5-1.5B",
+      "B": "allenai/OLMo-2-0425-1B",
+      "key": 0.943,
+      "picked": [
+        [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "0.01",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      ],
+      "0.01": {
+        "ridge": 0.951,
+        "delta_per_seed": [
+          0.0127,
+          -0.0078,
+          0.0184
+        ],
+        "verdict": "no significant difference"
+      },
+      "0.1": {
+        "ridge": 0.954,
+        "delta_per_seed": [
+          0.0146,
+          -0.0029,
+          0.0218
+        ],
+        "verdict": "not consistent across seeds"
+      },
+      "1": {
+        "ridge": 0.959,
+        "delta_per_seed": [
+          0.0171,
+          0.0076,
+          0.0232
+        ],
+        "verdict": "not consistent across seeds"
+      }
+    },
+    {
+      "A": "HuggingFaceTB/SmolLM2-1.7B",
+      "B": "Qwen/Qwen2.5-1.5B",
+      "key": 0.967,
+      "picked": [
+        [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "0.1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      ],
+      "0.01": {
+        "ridge": 0.946,
+        "delta_per_seed": [
+          -0.0107,
+          -0.0373,
+          -0.0162
+        ],
+        "verdict": "not consistent across seeds"
+      },
+      "0.1": {
+        "ridge": 0.949,
+        "delta_per_seed": [
+          -0.0076,
+          -0.0339,
+          -0.0136
+        ],
+        "verdict": "not consistent across seeds"
+      },
+      "1": {
+        "ridge": 0.952,
+        "delta_per_seed": [
+          -0.0054,
+          -0.0306,
+          -0.0086
+        ],
+        "verdict": "not consistent across seeds"
+      }
+    },
+    {
+      "A": "HuggingFaceTB/SmolLM2-1.7B",
+      "B": "allenai/OLMo-2-0425-1B",
+      "key": 0.945,
+      "picked": [
+        [
+          "1",
+          "1",
+          "0.1",
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "1",
+          "1",
+          "0.1",
+          "0.01"
+        ],
+        [
+          "0.1",
+          "1",
+          "1",
+          "1",
+          "0.01"
+        ]
+      ],
+      "0.01": {
+        "ridge": 0.899,
+        "delta_per_seed": [
+          -0.0687,
+          -0.0544,
+          -0.0143
+        ],
+        "verdict": "not consistent across seeds"
+      },
+      "0.1": {
+        "ridge": 0.902,
+        "delta_per_seed": [
+          -0.0668,
+          -0.0512,
+          -0.0123
+        ],
+        "verdict": "not consistent across seeds"
+      },
+      "1": {
+        "ridge": 0.907,
+        "delta_per_seed": [
+          -0.0623,
+          -0.0465,
+          -0.0076
+        ],
+        "verdict": "not consistent across seeds"
+      }
+    },
+    {
+      "A": "allenai/OLMo-2-0425-1B",
+      "B": "Qwen/Qwen2.5-1.5B",
+      "key": 0.934,
+      "picked": [
+        [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      ],
+      "0.01": {
+        "ridge": 0.911,
+        "delta_per_seed": [
+          -0.0196,
+          -0.0245,
+          -0.0241
+        ],
+        "verdict": "not consistent across seeds"
+      },
+      "0.1": {
+        "ridge": 0.915,
+        "delta_per_seed": [
+          -0.0148,
+          -0.0207,
+          -0.0205
+        ],
+        "verdict": "not consistent across seeds"
+      },
+      "1": {
+        "ridge": 0.921,
+        "delta_per_seed": [
+          -0.0086,
+          -0.0166,
+          -0.0141
+        ],
+        "verdict": "no significant difference"
+      }
+    },
+    {
+      "A": "allenai/OLMo-2-0425-1B",
+      "B": "HuggingFaceTB/SmolLM2-1.7B",
+      "key": 0.959,
+      "picked": [
+        [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "1",
+          "1",
+          "1",
+          "0.01",
+          "1"
+        ],
+        [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      ],
+      "0.01": {
+        "ridge": 0.901,
+        "delta_per_seed": [
+          -0.0622,
+          -0.0538,
+          -0.0555
+        ],
+        "verdict": "key better"
+      },
+      "0.1": {
+        "ridge": 0.903,
+        "delta_per_seed": [
+          -0.0607,
+          -0.0535,
+          -0.0542
+        ],
+        "verdict": "key better"
+      },
+      "1": {
+        "ridge": 0.907,
+        "delta_per_seed": [
+          -0.0545,
+          -0.0506,
+          -0.0497
+        ],
+        "verdict": "key better"
+      }
+    }
+  ],
+  "summary": {
+    "0.01": {
+      "key better": 1,
+      "no significant difference": 1,
+      "not consistent across seeds": 4
+    },
+    "0.1": {
+      "key better": 1,
+      "no significant difference": 1,
+      "not consistent across seeds": 4
+    },
+    "1": {
+      "key better": 1,
+      "no significant difference": 2,
+      "not consistent across seeds": 3
+    },
+    "ridge_above_key_all_seeds": {
+      "0.01": 0,
+      "0.1": 0,
+      "1": 1
+    },
+    "picked_counts": {
+      "0.01": 4,
+      "0.1": 5,
+      "1": 81
+    }
+  }
+}

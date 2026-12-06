@@ -1,0 +1,182 @@
+[
+  {
+    "A": "Qwen/Qwen2.5-1.5B",
+    "B": "HuggingFaceTB/SmolLM2-1.7B",
+    "key_auroc": 0.925,
+    "ridge_auroc": 0.951,
+    "matches_check1": true,
+    "auroc": {
+      "delta": 0.026,
+      "ci95": [
+        0.0043,
+        0.0483
+      ],
+      "p": 0.0214,
+      "folds_won": 4,
+      "folds": 5,
+      "p_holm": 0.0428,
+      "verdict": "Ridge better"
+    },
+    "auprc": {
+      "delta": 0.0245,
+      "ci95": [
+        -0.0055,
+        0.0552
+      ],
+      "p": 0.10439,
+      "folds_won": 3,
+      "folds": 5
+    },
+    "verdict": "Ridge better"
+  },
+  {
+    "A": "Qwen/Qwen2.5-1.5B",
+    "B": "allenai/OLMo-2-0425-1B",
+    "key_auroc": 0.785,
+    "ridge_auroc": 0.856,
+    "matches_check1": true,
+    "auroc": {
+      "delta": 0.0712,
+      "ci95": [
+        0.0366,
+        0.1051
+      ],
+      "p": 0.0002,
+      "folds_won": 5,
+      "folds": 5,
+      "p_holm": 0.0012,
+      "verdict": "Ridge better"
+    },
+    "auprc": {
+      "delta": 0.0725,
+      "ci95": [
+        0.033,
+        0.109
+      ],
+      "p": 0.0004,
+      "folds_won": 4,
+      "folds": 5
+    },
+    "verdict": "Ridge better"
+  },
+  {
+    "A": "HuggingFaceTB/SmolLM2-1.7B",
+    "B": "Qwen/Qwen2.5-1.5B",
+    "key_auroc": 0.89,
+    "ridge_auroc": 0.937,
+    "matches_check1": true,
+    "auroc": {
+      "delta": 0.0465,
+      "ci95": [
+        0.0262,
+        0.0683
+      ],
+      "p": 0.0002,
+      "folds_won": 5,
+      "folds": 5,
+      "p_holm": 0.0012,
+      "verdict": "Ridge better"
+    },
+    "auprc": {
+      "delta": 0.0635,
+      "ci95": [
+        0.0355,
+        0.0863
+      ],
+      "p": 0.0002,
+      "folds_won": 5,
+      "folds": 5
+    },
+    "verdict": "Ridge better"
+  },
+  {
+    "A": "HuggingFaceTB/SmolLM2-1.7B",
+    "B": "allenai/OLMo-2-0425-1B",
+    "key_auroc": 0.845,
+    "ridge_auroc": 0.92,
+    "matches_check1": true,
+    "auroc": {
+      "delta": 0.0748,
+      "ci95": [
+        0.0429,
+        0.1083
+      ],
+      "p": 0.0004,
+      "folds_won": 5,
+      "folds": 5,
+      "p_holm": 0.0016,
+      "verdict": "Ridge better"
+    },
+    "auprc": {
+      "delta": 0.0893,
+      "ci95": [
+        0.0445,
+        0.1271
+      ],
+      "p": 0.0002,
+      "folds_won": 5,
+      "folds": 5
+    },
+    "verdict": "Ridge better"
+  },
+  {
+    "A": "allenai/OLMo-2-0425-1B",
+    "B": "Qwen/Qwen2.5-1.5B",
+    "key_auroc": 0.896,
+    "ridge_auroc": 0.933,
+    "matches_check1": true,
+    "auroc": {
+      "delta": 0.0371,
+      "ci95": [
+        0.0169,
+        0.0588
+      ],
+      "p": 0.0008,
+      "folds_won": 5,
+      "folds": 5,
+      "p_holm": 0.0024,
+      "verdict": "Ridge better"
+    },
+    "auprc": {
+      "delta": 0.0533,
+      "ci95": [
+        0.024,
+        0.0785
+      ],
+      "p": 0.0004,
+      "folds_won": 5,
+      "folds": 5
+    },
+    "verdict": "Ridge better"
+  },
+  {
+    "A": "allenai/OLMo-2-0425-1B",
+    "B": "HuggingFaceTB/SmolLM2-1.7B",
+    "key_auroc": 0.925,
+    "ridge_auroc": 0.946,
+    "matches_check1": true,
+    "auroc": {
+      "delta": 0.0206,
+      "ci95": [
+        -0.0008,
+        0.0427
+      ],
+      "p": 0.05899,
+      "folds_won": 3,
+      "folds": 5,
+      "p_holm": 0.05899,
+      "verdict": "no significant difference"
+    },
+    "auprc": {
+      "delta": 0.025,
+      "ci95": [
+        -0.0017,
+        0.0535
+      ],
+      "p": 0.06839,
+      "folds_won": 3,
+      "folds": 5
+    },
+    "verdict": "no significant difference"
+  }
+]

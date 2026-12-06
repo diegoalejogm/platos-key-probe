@@ -1,0 +1,230 @@
+[
+  {
+    "A": "Qwen/Qwen2.5-1.5B",
+    "B": "HuggingFaceTB/SmolLM2-1.7B",
+    "key": {
+      "0": 0.9752,
+      "0.5": 0.9773,
+      "1": 0.9761
+    },
+    "key_overlap": {
+      "delta": 0.0009,
+      "ci95": [
+        -0.0044,
+        0.0063
+      ],
+      "p": 0.73693,
+      "folds_won": 3,
+      "folds": 5,
+      "p_holm": 1.0,
+      "verdict": "no significant difference"
+    },
+    "ridge": {
+      "0": 0.9911,
+      "0.5": 0.9919,
+      "1": 0.9927
+    },
+    "ridge_overlap": {
+      "delta": 0.0017,
+      "ci95": [
+        -0.0006,
+        0.0045
+      ],
+      "p": 0.18918,
+      "folds_won": 3,
+      "folds": 5,
+      "p_holm": 0.37836,
+      "verdict": "no significant difference"
+    }
+  },
+  {
+    "A": "Qwen/Qwen2.5-1.5B",
+    "B": "allenai/OLMo-2-0425-1B",
+    "key": {
+      "0": 0.9631,
+      "0.5": 0.964,
+      "1": 0.9693
+    },
+    "key_overlap": {
+      "delta": 0.0063,
+      "ci95": [
+        0.0029,
+        0.0102
+      ],
+      "p": 0.0002,
+      "folds_won": 5,
+      "folds": 5,
+      "p_holm": 0.0012,
+      "verdict": "higher with overlap"
+    },
+    "ridge": {
+      "0": 0.985,
+      "0.5": 0.9865,
+      "1": 0.991
+    },
+    "ridge_overlap": {
+      "delta": 0.006,
+      "ci95": [
+        0.0018,
+        0.0117
+      ],
+      "p": 0.0008,
+      "folds_won": 5,
+      "folds": 5,
+      "p_holm": 0.0048,
+      "verdict": "higher with overlap"
+    }
+  },
+  {
+    "A": "HuggingFaceTB/SmolLM2-1.7B",
+    "B": "Qwen/Qwen2.5-1.5B",
+    "key": {
+      "0": 0.9763,
+      "0.5": 0.9804,
+      "1": 0.9795
+    },
+    "key_overlap": {
+      "delta": 0.0032,
+      "ci95": [
+        -0.0014,
+        0.0083
+      ],
+      "p": 0.16818,
+      "folds_won": 4,
+      "folds": 5,
+      "p_holm": 0.67272,
+      "verdict": "no significant difference"
+    },
+    "ridge": {
+      "0": 0.9893,
+      "0.5": 0.9898,
+      "1": 0.9906
+    },
+    "ridge_overlap": {
+      "delta": 0.0014,
+      "ci95": [
+        -0.004,
+        0.006
+      ],
+      "p": 0.57254,
+      "folds_won": 4,
+      "folds": 5,
+      "p_holm": 0.57254,
+      "verdict": "no significant difference"
+    }
+  },
+  {
+    "A": "HuggingFaceTB/SmolLM2-1.7B",
+    "B": "allenai/OLMo-2-0425-1B",
+    "key": {
+      "0": 0.9738,
+      "0.5": 0.9769,
+      "1": 0.9814
+    },
+    "key_overlap": {
+      "delta": 0.0076,
+      "ci95": [
+        0.0022,
+        0.0138
+      ],
+      "p": 0.0028,
+      "folds_won": 5,
+      "folds": 5,
+      "p_holm": 0.014,
+      "verdict": "higher with overlap"
+    },
+    "ridge": {
+      "0": 0.9806,
+      "0.5": 0.9863,
+      "1": 0.9887
+    },
+    "ridge_overlap": {
+      "delta": 0.0082,
+      "ci95": [
+        0.0013,
+        0.0162
+      ],
+      "p": 0.0124,
+      "folds_won": 4,
+      "folds": 5,
+      "p_holm": 0.062,
+      "verdict": "no significant difference"
+    }
+  },
+  {
+    "A": "allenai/OLMo-2-0425-1B",
+    "B": "Qwen/Qwen2.5-1.5B",
+    "key": {
+      "0": 0.9788,
+      "0.5": 0.977,
+      "1": 0.9795
+    },
+    "key_overlap": {
+      "delta": 0.0006,
+      "ci95": [
+        -0.0036,
+        0.0048
+      ],
+      "p": 0.76452,
+      "folds_won": 2,
+      "folds": 5,
+      "p_holm": 1.0,
+      "verdict": "no significant difference"
+    },
+    "ridge": {
+      "0": 0.9879,
+      "0.5": 0.9859,
+      "1": 0.9908
+    },
+    "ridge_overlap": {
+      "delta": 0.0029,
+      "ci95": [
+        -0.0009,
+        0.0067
+      ],
+      "p": 0.12039,
+      "folds_won": 4,
+      "folds": 5,
+      "p_holm": 0.36117,
+      "verdict": "no significant difference"
+    }
+  },
+  {
+    "A": "allenai/OLMo-2-0425-1B",
+    "B": "HuggingFaceTB/SmolLM2-1.7B",
+    "key": {
+      "0": 0.9745,
+      "0.5": 0.9713,
+      "1": 0.9747
+    },
+    "key_overlap": {
+      "delta": 0.0002,
+      "ci95": [
+        -0.0047,
+        0.0051
+      ],
+      "p": 0.9589,
+      "folds_won": 3,
+      "folds": 5,
+      "p_holm": 1.0,
+      "verdict": "no significant difference"
+    },
+    "ridge": {
+      "0": 0.9843,
+      "0.5": 0.9871,
+      "1": 0.988
+    },
+    "ridge_overlap": {
+      "delta": 0.0038,
+      "ci95": [
+        0.0004,
+        0.0075
+      ],
+      "p": 0.0298,
+      "folds_won": 4,
+      "folds": 5,
+      "p_holm": 0.1192,
+      "verdict": "no significant difference"
+    }
+  }
+]
